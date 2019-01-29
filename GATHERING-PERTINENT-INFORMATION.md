@@ -4,7 +4,6 @@
 
 ### 1. Hand Method and other techniques using rangoli gun.
 ![1. Hand made rangoli](https://lh3.googleusercontent.com/FRyC5dZtu3f7POCPMjLY8WZDm6TyyK9IKVPmtjtn3crI7lAVzm0ciicKs6Zr6bcEGg-RvFA4xRlqAXhfb31_ViKz_vid0BYWjetijrYIPQttcPH_js8u_5Rh2fc0OwTfhTD7emjouzqzAjltgpXZ52-xitXT8XhESLBNmfdYeLGFZhgTzl3x9nfNl7Mtil2-4DUs9g7C3Pxr819x-UOahTN21WosU28qca7uUlslLuPUgaCHyvZZZ-36o4NVwTERyyPFGH_R-sOCW3UCjC03sG_xyiX9kITnPv3WFSgVVJzNp_4OzZeZpqFrXhIuI_VPu3AripKaeQuxAR1hO81XBUpPrKfx5pvwZNeY9M8Q0ojkTSX32gtEGPgBS7hf1akNld0oIqd4a5Ib8VfyHtNED5X0sj5w53q-NjFogBFezwNJjMc1qqrlQVII32NnMh63Wpt2Q-oK--ceSIpQGsg6qpZ9O4x615J0EFJdvxTMPb9ruaxm230XilBb2K6yQvVLHZub0edT0Ldfo0-r-GiO7D5e3W-8cxA1Yk-4KnvIBYFbt871tbJalsKCWimdGPrEBL7Hw2rgAx7_99UcY1PPoRDIuVVmnsFgv4I3bPQ8LcIvJ3A2vEeuCssNsDHACgaWIqfAvpHuvVP7hfg54fi-87o=w425-h194-no)
-
 FIG.1
 
 This is the common method used by people to draw rangoli. They fill the gun with rangoli powder and from opening they drop rangoli powder and prepare a free-handed rangoli. 
@@ -18,7 +17,6 @@ The second method is by doing free hand drawing with hand using rangoli powder.
 These methods are not easy and it requires some practice and skills to do a perfect rangoli design. So, we can use technology and prepare automated rangoli drawing machine.
 
 ## 2. Drawing Rangoli using XY-PLOTTER
-
 ![2.DRU-XY-plotter](https://lh3.googleusercontent.com/kOhY9Q8AlwdDBs6iEqilvGp2jx97KKOMBeSixy2-3_8ZuVhyZbek2dUhFIOJ3l40tUhf68hnB0WWtG4Pk5ne62BVdL0gKAi4d7u0CfaIRIUhBBpsW-W0ahdMNQra8wOFw-yM-0ozyC8lV-A6tiLoeRG94gVckKe7Xr0FhHNluTPVMnduiPN3o3NxBA2onoiPaf7v8_J2yE8wa0STQBUcDP6YuY-hr5GWqNvGRN-Zjqm8wfjZ6sDwa6wPzCcM4yGT2KjAUjiCPyStpoVDX7CZmO8MMJjHhnADvRgxa8E3O52O0M7f3CRFk3bwJTS6W6dSrXeUzJVHTiajh7dRmVjDv-DIUVIbiBme-K8fci2re5WJD3NB870Gh8BgxqcPdBsi88DKW8AAYIgHkhmVxSgIdbW0LdZBw_-pdWBUApGfi9EVd8aNvU0VffRNnnwpTwNC52oa3cDC_ebcrrtUCj8CPBXLA9cg-smtuZ00kNta-YnM8jOn3SECVdvK7CsbJYmDA-EbGEjMsGnprIan450aG59MM-EyD7R-NZVub2HmnviDXlqs0NyGKdamu0Nk05jSBo1xBzYBVHxMfpImWHsWXFrS8xVTDbO0LJokYDL3yvhoEHqNClJUvlO_8-0UhkLhqSzUci1a5NCTlZYMw1vKG5s=w1280-h720-no)
 
 FIG.2
