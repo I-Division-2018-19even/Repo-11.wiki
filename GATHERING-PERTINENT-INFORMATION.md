@@ -59,10 +59,7 @@ A **DC Motor** is an electrical machine that converts direct current electrical 
 ### **1.1 Construction of DC Motor**
 A DC motor is constructed with various components like stator,rotor,yoke,brushes,poles,armature windings,commutator and field windings.
 A stator is the static part of the DC machine that houses the field windings and receives the supply while rotor is the rotating part of the DC machine that brings about the mechanical rotations.All the above mentioned parts put together make up the total construction of DC motor.
-
-
-![DC MOTOR PARTS]
-(https://www.electrical4u.com/wp-content/uploads/dc-motor-parts.jpg)
+![DC MOTOR PARTS](https://www.electrical4u.com/wp-content/uploads/dc-motor-parts.jpg)
 
 ### **2. Servo Motor**
 
@@ -74,10 +71,7 @@ The Servo Motor basically consists of a DC Motor, a Gear system, a position sens
 
 ### **3.Stepper Motor**
 A stepper motor is a brushless,synchronous electro mechanical device which converts electrical power into mechanical power and can divide a full rotation into an expansive number of steps. It's position can be controlled accurately without any feedback mechanism, as long as the motor is carefully sized to the application. Stepper motors are similar to switched reluctance motors.
-
-
-![Stepper Motor]
-(https://www.electricaltechnology.org/wp-content/uploads/2016/12/Stepper-motor-winding-300x243.jpg)
+![Stepper Motor](https://www.electricaltechnology.org/wp-content/uploads/2016/12/Stepper-motor-winding-300x243.jpg)
 
 ### **3.1 Working Principle Of Stepper Motor**
 The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles. Due to the force of attraction and repulsion between permanent magnet rotor poles and stator poles, the rotor starts moving up to the position for which pulses are given to the stator.
