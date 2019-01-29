@@ -55,7 +55,7 @@ The robotic arm was fixed with powder dropping gun and it is mounted on a base. 
 
 ## **The components needed for our project:**
 ### **1.Working Principle Of DC Motor**
-A **DC Motor** is an electrical machine that converts direct current electrical energy into mechanical energy.The principle of working of a DC motor is that *whenever a current carrying conductor is placed in a magnetic field ,it experience a mechanical force.*The direction of this force is given by Fleming's Left Hand Rule.
+A **DC Motor** is an electrical machine that converts direct current electrical energy into mechanical energy.The principle of working of a DC motor is that _whenever a current carrying conductor is placed in a magnetic field ,it experience a mechanical force._The direction of this force is given by Fleming's Left Hand Rule.
 
 
 
