@@ -7,7 +7,7 @@
 ### 1. Hand Method and other techniques using rangoli gun.
 ![1. Hand made rangoli](https://lh3.googleusercontent.com/FRyC5dZtu3f7POCPMjLY8WZDm6TyyK9IKVPmtjtn3crI7lAVzm0ciicKs6Zr6bcEGg-RvFA4xRlqAXhfb31_ViKz_vid0BYWjetijrYIPQttcPH_js8u_5Rh2fc0OwTfhTD7emjouzqzAjltgpXZ52-xitXT8XhESLBNmfdYeLGFZhgTzl3x9nfNl7Mtil2-4DUs9g7C3Pxr819x-UOahTN21WosU28qca7uUlslLuPUgaCHyvZZZ-36o4NVwTERyyPFGH_R-sOCW3UCjC03sG_xyiX9kITnPv3WFSgVVJzNp_4OzZeZpqFrXhIuI_VPu3AripKaeQuxAR1hO81XBUpPrKfx5pvwZNeY9M8Q0ojkTSX32gtEGPgBS7hf1akNld0oIqd4a5Ib8VfyHtNED5X0sj5w53q-NjFogBFezwNJjMc1qqrlQVII32NnMh63Wpt2Q-oK--ceSIpQGsg6qpZ9O4x615J0EFJdvxTMPb9ruaxm230XilBb2K6yQvVLHZub0edT0Ldfo0-r-GiO7D5e3W-8cxA1Yk-4KnvIBYFbt871tbJalsKCWimdGPrEBL7Hw2rgAx7_99UcY1PPoRDIuVVmnsFgv4I3bPQ8LcIvJ3A2vEeuCssNsDHACgaWIqfAvpHuvVP7hfg54fi-87o=w425-h194-no)
 
-FIG.1
+_FIG.1_
 
 This is the common method used by people to draw rangoli. They fill the gun with rangoli powder and from opening they drop rangoli powder and prepare a free-handed rangoli. 
 The most traditional part is using hand. They are two techniques followed while drawing with hand.
@@ -22,7 +22,7 @@ These methods are not easy and it requires some practice and skills to do a perf
 ## 2. Drawing Rangoli using XY-PLOTTER
 ![2](https://lh3.googleusercontent.com/vBnRmOQ8RqsMPtP_PeyIbsyzO5opcS4YMAHhvA8ZfMpQ8fi6IkqVzZhwarwtyg4qSP1JtuNfmroh3evqGvvVJua4XYEagk0vy8gwcDycpgPnTWMMG0dmSNcnHzKtOkbvkblWpAHCnaDPjfZttpFxq6-VFP7zS8xbBfX61jvRFWjRHlSFuY7vlOrWFEcVjtnV1MDtErZgY07ZsEMbGFXK2MAJG9Ou2zQctfF-Cc7icsXYFpmh9hBAJJ7UTw-ZaGl0FD6BbVfabjXM6KVCQSwzM-SoDJysHxn-n1rUuvV7k_FgSVOyc_wpKkfoWc2IlMiKtOmPzY1vwLbvmK6p7nnXmzWvmmIXWH6KcbKF_9HySiRh_Wld7h237ON8Rvl7zhhkqFF9aLsfi3K_Uf4QI9WgpTKQ7eNJBnqWWJeoZEvWLgHI9cpOmhbRGung9gV5n5LVryqvh0n0hikm7-VUUODysm75wJIRpk2NIdbbKjzijGFoQryTpyMgEOvHars2FtYyUpz9d33eRQ1Y2xF0BLF4vLZWPCHddOqlEjiW-EO-kUfo51aBjhhoNbAVAxbnWVn5mUFBClbQKQ2xxTLFhGle402g8OuR3YxaVxJSMoXDDfZ77Xsk9EHLndgm_2V7TF6XS_qVchSqBT5f0Hmou0Rv7tg=w1280-h720-no)
 
-FIG.2
+_FIG.2_
 
 The machine works by using the X and Y axis as its main axis. A powder releasing gun is considered as a point and with the help of X and Y co-ordinates the machine will move and drop the rangoli powder at the desired point. So continuous drop of powder at points will create the required rangoli design.
 
@@ -31,14 +31,14 @@ The XY-plotter is controlled by a programmed arduino board. This method can be u
 ## 3) Rangoli Drawing BOT 
 ![3](https://lh3.googleusercontent.com/w9TIggUIonLUdU1YXA4iUlAzOCEMyfqXoNFij2ZMrwIk26jrGcqcVf0wMJ_NfhxjjnpoQ7z5T95OP3IXTM9fqBPwoJqaq1-4cUQ0Bv5wW1sYQqqYxucI6SLHQik9mImCY7H8pomHd9BM-gfmNIQbjplqnFN0M5sWNNrhd_2XmthUrmTy0trgsNlcawJDjkTSQkz4NSkMNmIpMNWCQq33Qmk6DS9RZaK72scD7unPLmB252Er2eiukWZr_wrQb_tpDmVBhixVOLEXf1CNdG1jnYfh6A6jtkRNuIj1lplo77Q9cz193JN6WanrCrlUNYrZi8aYj5tbdLWJvciwIFhYOE0gS5t1Eilo7au0cmWewQ-5i-0gcleLt4YoT6Se8vvmxgKrOrfLbsf7QGKwF5cUzAabRfAJePXT7GQ45q48AvSfKvMY1iMp0sdlgGxq63m_-Zx0jbYAby98EbS9H0j91KVvMdftdCHKoyJrcLQHnQP8m6u6oTke_wCEMLeCX36HcGWE_EfMyXL_9h3naI66CO22oiB0Kc3Q34Y8bc92iH--gD5swUwZHs6uX7y0Q2aVwS6tGVv_D8qOpoMggZ7hVcIWq9WReVEineF0TSYoK5rqOjEPJK4UpDmwTJUeMhUSyGrIgjU2SXlBedxxT_0vJGs=w480-h360-no)
 
-FIG.3
+_FIG.3_
 
 The BOT is attached with a powder dropping gun and is controlled using a stepper motor. The BOT moves in the path of the robot’s path. A camera is placed above the bot which captures video and sends the frames to the computer the computer processes the frames and guides the robot in aliening itself accordingly. The BOT will not be able to draw complicated designs and curves.
 
 ## 4) Robotic Rangoli drawing
 ![4.](https://lh3.googleusercontent.com/0FlzeeHiILmUDlzLp0EJOkJSW_10MlWtrg8wsLAfA2XC-XS4UxmYMfay8IusoD5j2rDrwGJs6D482wl4bPhyoFJGq0n-zQSbFR9aowfZdK09LpOOukUWqCZc753WDy0GNZZcAX3ZF4iVz8v_QzJsiNWzoZ5ObFAxIDWQl5UMY6Smxy1XDKXIijn9-6ivGRw4y-yhJiUm30-YPvZWQgnYwSqvn_uTHbTeVi3Y6ENjc3oYHAmcWnxL5vV7_eIaZxX2Xf8wjyYsFT12z8AOTfErCTWpVwWzq3_DZtVgXVyrj3w1-v0y2zBu9vZ1LkiVOLeCOZToPRhLZxLZYE_ubUN6N9P_3VfYl9DdzyGuCTwiUxXzYhJQKoSMQ1GzKEKXARFulGAtThbQGCqyKVR8yhqos1_qYCTFZmqTqBLfL1X_cQqMomHS_FhudGkWrYsbcTaMFz5rRkBsSmUeo92Xx3u7Sy2P4I3L05Jfq8rgjW6V8bKCuNsIEM5JyDgWJZeJ1JLSKcHaB1WsgP4Gr9aT9N2147yzNl7R9q6tLYo7FZrAU8ScBlzpjOBCq5fgTJWt1De_zOCDu224Wl8kblVEuexE4nVDUWzXpjULndljpdnZJuSUTf3bBwvYr7yzJ3xa9JzSFntEE7EwNt9tB_GVpMp71xc=w418-h235-no)
 
-FIG.4
+_FIG.4_
 
 The robotic arm was fixed with powder dropping gun and it is mounted on a base. So, when the design is uploaded the robotic arm moves in the required direction and drops the rangoli.
 
