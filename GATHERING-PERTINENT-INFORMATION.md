@@ -20,6 +20,7 @@ These methods are not easy and it requires some practice and skills to do a perf
 ![2.DRU-XY-plotter](https://lh3.googleusercontent.com/kOhY9Q8AlwdDBs6iEqilvGp2jx97KKOMBeSixy2-3_8ZuVhyZbek2dUhFIOJ3l40tUhf68hnB0WWtG4Pk5ne62BVdL0gKAi4d7u0CfaIRIUhBBpsW-W0ahdMNQra8wOFw-yM-0ozyC8lV-A6tiLoeRG94gVckKe7Xr0FhHNluTPVMnduiPN3o3NxBA2onoiPaf7v8_J2yE8wa0STQBUcDP6YuY-hr5GWqNvGRN-Zjqm8wfjZ6sDwa6wPzCcM4yGT2KjAUjiCPyStpoVDX7CZmO8MMJjHhnADvRgxa8E3O52O0M7f3CRFk3bwJTS6W6dSrXeUzJVHTiajh7dRmVjDv-DIUVIbiBme-K8fci2re5WJD3NB870Gh8BgxqcPdBsi88DKW8AAYIgHkhmVxSgIdbW0LdZBw_-pdWBUApGfi9EVd8aNvU0VffRNnnwpTwNC52oa3cDC_ebcrrtUCj8CPBXLA9cg-smtuZ00kNta-YnM8jOn3SECVdvK7CsbJYmDA-EbGEjMsGnprIan450aG59MM-EyD7R-NZVub2HmnviDXlqs0NyGKdamu0Nk05jSBo1xBzYBVHxMfpImWHsWXFrS8xVTDbO0LJokYDL3yvhoEHqNClJUvlO_8-0UhkLhqSzUci1a5NCTlZYMw1vKG5s=w1280-h720-no)
 
 FIG.2
+
 The machine works by using the X and Y axis as its main axis. A powder releasing gun is considered as a point and with the help of X and Y co-ordinates the machine will move and drop the rangoli powder at the desired point. So continuous drop of powder at points will create the required rangoli design.
 
 The XY-plotter is controlled by a programmed arduino board. This method can be used to draw any design but the only constrain is it can be used to draw design in a fixed area and to draw large rangoli we need to build completely a new kind of device.
