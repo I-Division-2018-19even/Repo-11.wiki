@@ -68,6 +68,8 @@ A DC motor is constructed with:
 2.7 Commutator
 2.8 Brushes
 A stator is the static part of the DC machine that houses the field windings and receives the supply while rotor is the rotating part of the DC machine that brings about the mechanical rotations.All the above mentioned parts put together make up the total construction of DC motor.
+
+
 ![DC MOTOR PARTS](https://www.electrical4u.com/wp-content/uploads/dc-motor-parts.jpg)
 
 
