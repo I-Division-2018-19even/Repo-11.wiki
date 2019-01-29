@@ -56,6 +56,19 @@ The robotic arm was fixed with powder dropping gun and it is mounted on a base. 
 ## **The components needed for our project:**
 ### **1.Working Principle Of DC Motor**
 A **DC Motor** is an electrical machine that converts direct current electrical energy into mechanical energy.The principle of working of a DC motor is that whenever a current carrying conductor is placed in a magnetic field ,it experience a mechanical force.The direction of this force is given by Fleming's Left Hand Rule.
+### **2.Construction of DC Motor**
+A DC motor is constructed with:
+
+2.1 Stator
+2.2 Rotor
+2.3 Yoke
+2.4 Poles
+2.5 Field windings
+2.6 Armature windings
+2.7 Commutator
+2.8 Brushes
+A stator is the static part of the DC machine that houses the field windings and receives the supply while rotor is the rotating part of the DC machine that brings about the mechanical rotations.All the above mentioned parts put together make up the total construction of DC motor.
+![DC MOTOR PARTS](https://www.electrical4u.com/wp-content/uploads/dc-motor-parts.jpg)
 
 
 
