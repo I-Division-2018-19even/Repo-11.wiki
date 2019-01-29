@@ -1,5 +1,7 @@
 # **GATHERING PERTINENT INFORMATION**
 
+## **SOURCES**
+  Blogs, technical websites, youtube.
 ## **Existing solution**
 
 ### 1. Hand Method and other techniques using rangoli gun.
