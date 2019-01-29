@@ -53,7 +53,9 @@ The robotic arm was fixed with powder dropping gun and it is mounted on a base. 
 
 4.https://www.google.com/search?q=rangoli+gun&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjl3JydnI_gAhXQbisKHWcHDE0Q_AUIDygC&biw=1536&bih=706&dpr=1.25#imgrc=l5-31DoE5in9ZM:
 
-
+## **The components needed for our project:**
+### **1.Working Principle Of DC Motor**
+A **DC Motor** is an electrical machine that converts direct current electrical energy into mechanical energy.The principle of working of a DC motor is that *whenever a current carrying conductor is placed in a magnetic field ,it experience a mechanical force.*The direction of this force is given by Fleming's Left Hand Rule.
 
 
 
