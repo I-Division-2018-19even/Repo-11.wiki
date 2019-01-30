@@ -48,15 +48,6 @@ _FIG.4_
 The robotic arm was fixed with powder dropping gun and it is mounted on a base. So, when the design is uploaded the robotic arm moves in the required direction and drops the rangoli.
 
 
-### References:
-
-1. https://www.google.com/search?q=xy+plotter+rangoli+machine&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjuhsSahYvgAhWDvI8KHeZ_CEcQ_AUIDigB&biw=1536&bih=750#imgrc=XYpk090cEaz06M:
-
-2.https://www.google.com/search?q=rangoli+making+bot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiSn5qH2o3gAhVUaCsKHRUqD5gQ_AUIDygC&biw=1536&bih=750#imgrc=c_fL2FYmhChrIM:
-
-3.https://www.youtube.com/watch?v=b425VXnXYhY 
-
-4.https://www.google.com/search?q=rangoli+gun&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjl3JydnI_gAhXQbisKHWcHDE0Q_AUIDygC&biw=1536&bih=706&dpr=1.25#imgrc=l5-31DoE5in9ZM:
 
 ## **The components needed for our project:**
 ### **1 Working Principle Of DC Motor**
@@ -80,6 +71,16 @@ A stepper motor is a brushless,synchronous electro mechanical device which conve
 
 ### **3.1 Working Principle Of Stepper Motor**
 The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles. Due to the force of attraction and repulsion between permanent magnet rotor poles and stator poles, the rotor starts moving up to the position for which pulses are given to the stator.
+
+### References:
+
+1. https://www.google.com/search?q=xy+plotter+rangoli+machine&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjuhsSahYvgAhWDvI8KHeZ_CEcQ_AUIDigB&biw=1536&bih=750#imgrc=XYpk090cEaz06M:
+
+2.https://www.google.com/search?q=rangoli+making+bot&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiSn5qH2o3gAhVUaCsKHRUqD5gQ_AUIDygC&biw=1536&bih=750#imgrc=c_fL2FYmhChrIM:
+
+3.https://www.youtube.com/watch?v=b425VXnXYhY 
+
+4.https://www.google.com/search?q=rangoli+gun&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjl3JydnI_gAhXQbisKHWcHDE0Q_AUIDygC&biw=1536&bih=706&dpr=1.25#imgrc=l5-31DoE5in9ZM:
 
 
 
