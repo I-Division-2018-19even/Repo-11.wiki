@@ -36,7 +36,11 @@ The XY-plotter is controlled by a programmed arduino board. This method can be u
 
 _FIG.3_
 
-The aim of this rangoli drawing bot is to draw simple shapes on the floor.In this robot for drawing simple shapes arduino codes are written for the given shapes accordingly which enables the robot to draw a rangoli of the given shape by taking care of where to and where not to drop the rangoli powder.The power dropping device is controlled by a servo motor which regulates the opening of the valves of dropping gun for making a proper design.A vibrator is installed with the funnels for the continuous movement of the rangoli powder. A camera is placed above the bot which captures video and sends the frames to the computer,the computer processes the frames and guides the robot in aligning itself accordingly.Camera takes the image of the two patches of different colour on the bot and compares their centroid so that robot can be made parallel to the lines drawn and thus can be aligned properly.The bot can only draw simple shapes ,it can't draw complicated shapes.The various components used for the construction of the bot were Arduino UNO,H-bridge L298,battery,caster wheel,robot mount DC motors and servo motor.
+The aim of this rangoli drawing bot is to draw simple shapes on the floor.In this robot for drawing simple shapes arduino codes are written for the given shapes accordingly which enables the robot to draw a rangoli of the given shape by taking care of where to and where not to drop the rangoli powder.
+
+The power dropping device is controlled by a servo motor which regulates the opening of the valves of dropping gun for making a proper design.A vibrator is installed with the funnels for the continuous movement of the rangoli powder. A camera is placed above the bot which captures video and sends the frames to the computer,the computer processes the frames and guides the robot in aligning itself accordingly.Camera takes the image of the two patches of different colour on the bot and compares their centroid so that robot can be made parallel to the lines drawn and thus can be aligned properly.The bot can only draw simple shapes ,it can't draw complicated shapes.
+
+The various components used for the construction of the bot were Arduino UNO,H-bridge L298,battery,caster wheel,robot mount DC motors and servo motor.
 
 ## 4) Robotic Rangoli drawing
 
@@ -54,6 +58,9 @@ A DC motor is a rotary electrical machine which converts electrical energy into 
 
 ### **1.1. Working Principle Of DC Motor**
 The principle of working of a DC motor is that whenever a current carrying conductor is placed in a magnetic field ,it experience a mechanical force.The direction of this force is given by Fleming's Left Hand Rule.
+
+![dc](https://www.elprocus.com/wp-content/uploads/2013/10/How-Brushless-DC-Motors-Work.png)
+
 ### **1.2. Construction of DC Motor**
 A DC motor is constructed with various components like stator,rotor,yoke,brushes,poles,armature windings,commutator and field windings.
 A stator is the static part of the DC machine that houses the field windings and receives the supply while rotor is the rotating part of the DC machine that brings about the mechanical rotations.All the above mentioned parts put together make up the total construction of DC motor.
@@ -63,6 +70,8 @@ A stator is the static part of the DC machine that houses the field windings and
 ### **2. Servo Motor**
 
 A servo motor is an electrical device which can push or rotate an object with great precision. If you want to rotate and object at some specific angles or distance, then you use servo motor. It is just made up of simple motor which run through servo mechanism.If motor is used is DC powered then it is called DC servo motor, and if it is AC powered motor then it is called AC servo motor. We can get a very high torque servo motor in a small and light weight packages.
+
+![sevo motor](http://www.shopathomes.co/1016-large_default/s3003-servo-motor.jpg)
 
 ### **2.1. Working Principle Of Servo Motor**
 
@@ -75,6 +84,8 @@ A stepper motor is a brushless,synchronous electro mechanical device which conve
 
 ### **3.1. Working Principle Of Stepper Motor**
 The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles. Due to the force of attraction and repulsion between permanent magnet rotor poles and stator poles, the rotor starts moving up to the position for which pulses are given to the stator.
+
+![stepper motor diagram](https://qph.fs.quoracdn.net/main-qimg-73cef85fae6164ebb40e5fe38f0bc680)
 
 ### **4.IR Sensor**
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These sensors measure only infrared radiation,rather than emitting it that is called as a passive IR sensor.All objects radiate some infrared radiations which are not visible to human eye thus these sensor can detect those radiations easily.
