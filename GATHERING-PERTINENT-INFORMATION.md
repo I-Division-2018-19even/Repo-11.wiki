@@ -36,7 +36,7 @@ The XY-plotter is controlled by a programmed arduino board. This method can be u
 
 _FIG.3_
 
-The BOT is attached with a powder dropping gun and is controlled using a stepper motor. The BOT moves in the path of the robot’s path. A camera is placed above the bot which captures video and sends the frames to the computer the computer processes the frames and guides the robot in aliening itself accordingly. The BOT will not be able to draw complicated designs and curves.
+The aim of this rangoli drawing bot is to draw simple shapes on the floor.In this robot for drawing simple shapes arduino codes are written for the given shapes accordingly which enables the robot to draw a rangoli of the given shape by taking care of where to and where not to drop the rangoli powder.The power dropping device is controlled by a servo motor which regulates the opening of the valves of dropping gun for making a proper design.A vibrator is installed with the funnels for the continuous movement of the rangoli powder. A camera is placed above the bot which captures video and sends the frames to the computer,the computer processes the frames and guides the robot in aligning itself accordingly.Camera takes the image of the two patches of different colour on the bot and compares their centroid so that robot can be made parallel to the lines drawn and thus can be aligned properly.The bot can only draw simple shapes ,it can't draw complicated shapes.The various components used for the construction of the bot were Arduino UNO,H-bridge L298,battery,caster wheel,robot mount DC motors and servo motor.
 
 ## 4) Robotic Rangoli drawing
 
@@ -48,26 +48,32 @@ The robotic arm was fixed with powder dropping gun and it is mounted on a base. 
 
 
 ## **The components needed for our project:**
-### **1 Working Principle Of DC Motor**
-A **DC Motor** is an electrical machine that converts direct current electrical energy into mechanical energy.The principle of working of a DC motor is that whenever a current carrying conductor is placed in a magnetic field ,it experience a mechanical force.The direction of this force is given by Fleming's Left Hand Rule.
-### **1.1 Construction of DC Motor**
+The various components needed for our project are Arduino mega,cable,IR sensor,DC motor,channel relay,potentiometer,breadboard 440 pts,servo motor,stepper motor,stepper motor driver,wires etc.Some of the components are described below:
+### **1. DC Motor** 
+A DC motor is a rotary electrical machine which converts electrical energy into mechanical energy.
+
+### **1.1. Working Principle Of DC Motor**
+The principle of working of a DC motor is that whenever a current carrying conductor is placed in a magnetic field ,it experience a mechanical force.The direction of this force is given by Fleming's Left Hand Rule.
+### **1.2. Construction of DC Motor**
 A DC motor is constructed with various components like stator,rotor,yoke,brushes,poles,armature windings,commutator and field windings.
 A stator is the static part of the DC machine that houses the field windings and receives the supply while rotor is the rotating part of the DC machine that brings about the mechanical rotations.All the above mentioned parts put together make up the total construction of DC motor.
+
 ![DC MOTOR PARTS](https://www.electrical4u.com/wp-content/uploads/dc-motor-parts.jpg)
 
 ### **2. Servo Motor**
 
 A servo motor is an electrical device which can push or rotate an object with great precision. If you want to rotate and object at some specific angles or distance, then you use servo motor. It is just made up of simple motor which run through servo mechanism.If motor is used is DC powered then it is called DC servo motor, and if it is AC powered motor then it is called AC servo motor. We can get a very high torque servo motor in a small and light weight packages.
 
-### **2.1 Working Principle Of Servo Motor**
+### **2.1. Working Principle Of Servo Motor**
 
 The Servo Motor basically consists of a DC Motor, a Gear system, a position sensor and a control circuit. The DC motors get powered from a battery and run at high speed and low torque. The Gear and shaft assembly connected to the DC motors lower this speed into sufficient speed and higher torque. The position sensor senses the position of the shaft from its definite position and feeds the information to the control circuit. The control circuit accordingly decodes the signals from the position sensor and compares the actual position of the motors with the desired position and accordingly controls the direction of rotation of the DC motor to get the required position. The Servo Motor generally requires DC supply of 4.8 V to 6 V.
 
 ### **3.Stepper Motor**
 A stepper motor is a brushless,synchronous electro mechanical device which converts electrical power into mechanical power and can divide a full rotation into an expansive number of steps. It's position can be controlled accurately without any feedback mechanism, as long as the motor is carefully sized to the application. Stepper motors are similar to switched reluctance motors.
+
 ![Stepper Motor](https://www.electricaltechnology.org/wp-content/uploads/2016/12/Stepper-motor-winding-300x243.jpg)
 
-### **3.1 Working Principle Of Stepper Motor**
+### **3.1. Working Principle Of Stepper Motor**
 The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles. Due to the force of attraction and repulsion between permanent magnet rotor poles and stator poles, the rotor starts moving up to the position for which pulses are given to the stator.
 
 ### **4.IR Sensor**
@@ -79,12 +85,14 @@ Quantum type infrared detectors offer higher detection performance and are faste
 
 Active infrared sensors consist of two elements: infrared source and infrared detector. Infrared sources include an LED or infrared laser diode. Infrared detectors include photodiodes or phototransistors. The energy emitted by the infrared source is reflected by an object and falls on the infrared detector.
 
-#### **4.2.Principle of working of IR sensor**
+### **4.2.Principle of working of IR sensor**
 
 An IR sensor consists of an IR LED and an IR photodiode; together they are called as Photo – Coupler or Opto – Coupler.
+
 ![ir sensor](https://qph.fs.quoracdn.net/main-qimg-bc230e20a836dd7e74fe2aeea78798fe.webp)
+
 When the IR transmitter emits radiation, it reaches the object and some of the radiation reflects back to the IR receiver. Based on the intensity of the reception by the IR receiver, the output of the sensor is defined.
-#### ** IR Sensor Circuit**
+### **IR Sensor Circuit**
 It consists of an IR LED, a photodiode, a potentiometer, an IC Operational amplifier and an LED.
 
 IR LED emits infrared light. The Photodiode detects the infrared light. An IC Op–Amp is used as a voltage comparator. The potentiometer is used to calibrate the output of the sensor according to the requirement.
@@ -96,6 +104,8 @@ The positioning of the IR LED and the IR Receiver is an important factor. When t
 ![IR SENSOR CIRCUIT](https://www.elprocus.com/wp-content/uploads/2015/01/IR-sensor-circuit-diagram-400x250.jpg)
 ### **5. Breadboard**
 A breadboard is a construction base for prototyping of electronics.A modern solderless breadboard socket consists of a perforated block of plastic with numerous tin plated phosphor bronze or nickel silver alloy spring clips under the perforations. The clips are often called tie points or contact points.
+![breadboard](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Beginning.jpg/220px-Beginning.jpg)
+
 ### **6.Jumper Wires**
 Jumper wires are conducting wires which are used to establish an electrical connection between two points in a circuit.The main purpose of these wires is to modify a circuit or to diagnose problem in a circuit.
 
