@@ -6,7 +6,7 @@
 
 ### 1. Hand Method and other techniques using rangoli gun.
 
-
+![fig.1](https://user-images.githubusercontent.com/46894997/52060982-5bad1200-2593-11e9-86fc-49aba3c19dc6.jpg)
 
 _FIG.1_
 
