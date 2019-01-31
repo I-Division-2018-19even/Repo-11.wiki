@@ -70,6 +70,36 @@ A stepper motor is a brushless,synchronous electro mechanical device which conve
 ### **3.1 Working Principle Of Stepper Motor**
 The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles. Due to the force of attraction and repulsion between permanent magnet rotor poles and stator poles, the rotor starts moving up to the position for which pulses are given to the stator.
 
+### **4.IR Sensor**
+An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These sensors measure only infrared radiation,rather than emitting it that is called as a passive IR sensor.All objects radiate some infrared radiations which are not visible to human eye thus these sensor can detect those radiations easily.
+### **4.1.Types of IR Sensor**
+Infrared sensors can be passive or active. Passive infrared sensors are basically Infrared detectors. Passive infrared sensors do not use any infrared source and detects energy emitted by obstacles in the field of view. They are of two types: quantum and thermal. Thermal infrared sensors use infrared energy as the source of heat and are independent of wavelength. Thermocouples, pyroelectric detectors and bolometers are the common types of thermal infrared detectors.
+
+Quantum type infrared detectors offer higher detection performance and are faster than thermal type infrared detectors. The photosensitivity of quantum type detectors is wavelength dependent. Quantum type detectors are further classified into two types: intrinsic and extrinsic types. Intrinsic type quantum detectors are photoconductive cells and photovoltaic cells.
+
+Active infrared sensors consist of two elements: infrared source and infrared detector. Infrared sources include an LED or infrared laser diode. Infrared detectors include photodiodes or phototransistors. The energy emitted by the infrared source is reflected by an object and falls on the infrared detector.
+
+#### **4.2.Principle of working of IR sensor**
+
+An IR sensor consists of an IR LED and an IR photodiode; together they are called as Photo – Coupler or Opto – Coupler.
+![ir sensor](https://qph.fs.quoracdn.net/main-qimg-bc230e20a836dd7e74fe2aeea78798fe.webp)
+When the IR transmitter emits radiation, it reaches the object and some of the radiation reflects back to the IR receiver. Based on the intensity of the reception by the IR receiver, the output of the sensor is defined.
+#### ** IR Sensor Circuit**
+It consists of an IR LED, a photodiode, a potentiometer, an IC Operational amplifier and an LED.
+
+IR LED emits infrared light. The Photodiode detects the infrared light. An IC Op–Amp is used as a voltage comparator. The potentiometer is used to calibrate the output of the sensor according to the requirement.
+
+When the light emitted by the IR LED is incident on the photodiode after hitting an object, the resistance of the photodiode falls down from a huge value. One of the input of the op–amp is at threshold value set by the potentiometer. The other input to the op-amp is from the photodiode’s series resistor. When the incident radiation is more on the photodiode, the voltage drop across the series resistor will be high. In the IC, both the threshold voltage and the voltage across the series resistor are compared. If the voltage across the resistor series to photodiode is greater than that of the threshold voltage, the output of the IC Op–Amp is high. As the output of the IC is connected to an LED, it lightens up. The threshold voltage can be adjusted by adjusting the potentiometer depending on the environmental conditions.
+
+The positioning of the IR LED and the IR Receiver is an important factor. When the IR LED is held directly in front of the IR receiver, this setup is called Direct Incidence. In this case, almost the entire radiation from the IR LED will fall on the IR receiver. Hence there is a line of sight communication between the infrared transmitter and the receiver. If an object falls in this line, it obstructs the radiation from reaching the receiver either by reflecting the radiation or absorbing the radiation.
+
+![IR SENSOR CIRCUIT](https://www.elprocus.com/wp-content/uploads/2015/01/IR-sensor-circuit-diagram-400x250.jpg)
+### **5. Breadboard**
+A breadboard is a construction base for prototyping of electronics.A modern solderless breadboard socket consists of a perforated block of plastic with numerous tin plated phosphor bronze or nickel silver alloy spring clips under the perforations. The clips are often called tie points or contact points.
+### **6.Jumper Wires**
+Jumper wires are conducting wires which are used to establish an electrical connection between two points in a circuit.The main purpose of these wires is to modify a circuit or to diagnose problem in a circuit.
+
+
 ### References:
 
 1. https://www.google.com/search?q=xy+plotter+rangoli+machine&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjuhsSahYvgAhWDvI8KHeZ_CEcQ_AUIDigB&biw=1536&bih=750#imgrc=XYpk090cEaz06M:
