@@ -22,8 +22,7 @@ These methods are not easy and it requires some practice and skills to do a perf
 
 ## 2. Drawing Rangoli using XY-PLOTTER
 
-![fig 2](https://lh3.googleusercontent.com/j_iZfchpjSPP17afO-d9qBNcAH_CrhFi1wJMrGRGd66Gl7Dre8KtYt25tozwDMPHX0L4-55GwdnALDgsOYs8rMSygg5rbwULixRhrAumd2ZJvhmA9RwJEzAOIxf9F1IbVPT-DMsPpRnyVMNzyeO7MJduvilvIRmCxfZM6XPUsGflyip2szFg6-mUV3aFaDnzXX3H5AVNBdRAd_iB6ZM97cp9OCWmE3c0sYlpjxVPmhATguMOaAVNX3GVTnaD3-f9zLiBoktvWEM4t65RqqYx3DDOWJlSUhuBYCupBKCxbSJZQBQsVXtdihAesXWihTPf1Ygsd_S3R2LnI-FhxCEf_-AaP8mDztwvsbzId-zWu4zHVcfREEY3bDu8K-PSN12oTQ0XBBBKdT1HB2qwCA-OUyoM3NldSHHqPY9CzdIqIx-7zAmkG0n851pVXbh9EffFPBXuaErsZkdMsvF99mvW4bDkEEMuxjKMaCV8L4NrG0o1UQzdIfOzShdPswm-g1LedlBUtBsXY5xYa8NVlq7B9I0e0ZvSmQymYikHh1IIDGOZHhLSOQ703wiPCUAhLhdn_1fxLPDR8t4PvkPFb-gQ7OgnoG6QEBOISc39VIJynAWVdNuqiN3a5vmNVG_yl2SdE_CDUSZ4JeD2KL82pSg9MDU=w1280-h720-no)
-
+![fig 2](https://user-images.githubusercontent.com/46894997/52061332-0fae9d00-2594-11e9-8402-ea64aeca91d2.jpg)
 
 _FIG.2_
 
@@ -33,7 +32,7 @@ The XY-plotter is controlled by a programmed arduino board. This method can be u
 
 ## 3) Rangoli Drawing BOT 
 
-![fig3](https://lh3.googleusercontent.com/wzO2NgXQpnLUADFH-CfgOnsm6Qax79aPNG70lU9mzMVST9u49v55jts06834SyEZwylMvY9V8hCVrfUwJQ7ffG6XXMaoLrxdtPgDEZtW02ctXmZumZRBKRoOgDbjJ00tnb1OOh3s_1L2Jb_SPb3GBRuJ6_0Wmw009XH-xFGnlwq7vaSQ_fWNsaxt9StdTEtfI2Q25ln3IGAhks9Y65LSlKX5KK4qsD6VmIx9x_UI4c6L_86WW42OjqA79pIvL4kriGgpkw7M3cJRZIQYprI_89lbUOsmLKMW6FfJ6_SEo_3CtgJV0UHR2ImmC-HxawrceYoCS2hf-62wSsVUHGDohiBKQZoydX4X8KuYHs9R5KUolhfqy93Fy_ZlZRg0QlHMSkIZL9YZgjuwPaJuEnLeW_c0iRMmb-m4C1tQfNgA3uWff7kZb6w1b-cXc2VY79LKcIxRTJ7166T2j4r1c9o-LWCDl_5GeC5vQQIPaZ03EG1WeZq4R7d1fi2_aYBqSBJulwRB0L_oWUkWwzIXqnHcCun7IPBnIH7W2_Op5Jjx5h8Te8jZrdWeSooqK_j3urALQQd4uVfM8VLcqmscfJtdVEkV-2QgEzAYcLxZeuV-sar0EsbNqRQtitHYGNKe76e0wc2c0I9yT66IQrTL_0a0qEQ=w480-h360-no)
+![fig 3](https://user-images.githubusercontent.com/46894997/52061252-e7bf3980-2593-11e9-8310-870b89e18c2f.jpg)
 
 _FIG.3_
 
@@ -41,8 +40,7 @@ The BOT is attached with a powder dropping gun and is controlled using a stepper
 
 ## 4) Robotic Rangoli drawing
 
-![fig 4](https://lh3.googleusercontent.com/9NV2yHqdQQFdvvllE_wGh0X-gf-3ZXXQl_jbOz4XMknpmCFrwrePfOv51NGy2fxvyN-3lGWFURnWKNUu25kALSmJTg433ZUx-uCyOmJ9sYYaeiIcr-uZVPQiy9medDJaaHxPoQB4q1qRFDwIB7cBJk2-5BZcdbRjJQl3mQ2jnCo3TWL5dUmU-myVIQHfuWBvBF4PifnVIrYkIUrpKa94y5sj4C1Rbpjl6KmhDYUDTufnR4RkM-qA5X9kWbKRFEsqclUUtmT-NPt6sDkIO9qDsJR823l7oeBrQICzjQZsAZeqLoM38ewHwOv37avc4mEOFr_EWsJ02gvksQCZrVgQX4TeYCqbZP2o13qG2R9YO4m4Z-6OsOGmlURsHvduQK_9cSjAhuwKfsPeik-0Kh-7VjJR0xMjfco7tM1gAInv6vbghtHQtOiVczvrLb0hVbzfKJn6pVSfcugkISZTmGjXKdm_L5NdmQqR_-2hVobfBNbGaxqK2tZMSBQW8fb9Imbgrc34UXZfU8Vlx7-0CQUeVs-XwUNDAfXy2KKEnvuE2LKL1cE18_FOZdV-H_15oeP8_LKUblSX6_g41C4QMyziZuOgRIwLEDMZVaMd4w9X_fsTVeVlPiof781D6ZJ7Qn36bHLx-MDSLFPvBd2153Covcw=w1280-h720-no)
-
+![fig4](https://user-images.githubusercontent.com/46894997/52061134-aaf34280-2593-11e9-832e-09f128af7a17.jpg)
 _FIG.4_
 
 The robotic arm was fixed with powder dropping gun and it is mounted on a base. So, when the design is uploaded the robotic arm moves in the required direction and drops the rangoli.
