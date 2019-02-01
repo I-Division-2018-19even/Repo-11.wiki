@@ -46,11 +46,11 @@ The power dropping device is controlled by a servo motor which regulates the ope
 
 The various components used for the construction of the bot were Arduino UNO,H-bridge L298,battery,caster wheel,robot mount DC motors and servo motor.
 
-4) CNC- Machining
+## 4) CNC- Machining
 
 CNC machining is a manufacturing process in which per-programmed computer software dictates the movement of factory tools and machinery. The process can be used to control a range of complex machinery, from grinders and lathes to mills and routers. With CNC machining, three-dimensional cutting tasks can be accomplished in a single set of prompts.
 
-## 4) Robotic Rangoli drawing
+## 5) Robotic Rangoli drawing
 
 ![fig4](https://user-images.githubusercontent.com/46894997/52061134-aaf34280-2593-11e9-832e-09f128af7a17.jpg)
 _FIG.4_
