@@ -49,7 +49,8 @@ The various components used for the construction of the bot were Arduino UNO,H-b
 ## 4) CNC- Machining
 
 CNC machinig is a process in which the machine makes movement based on the pre-programmed computer software input from the computer. This machine has vast applications and it is major manufacturing process. So, when the machine is activated then the programme will instruct the machine in making its movements.
-The CNC machine makes movement with the help of X and Y axis.
+In CNC machining, movement is usually directed across X and Y axes. The tool, in turn, is positioned and guided via stepper or servo motors, which replicate exact movements as determined by the G-code. 
+
 ## 5) Robotic Rangoli drawing
 
 ![fig4](https://user-images.githubusercontent.com/46894997/52061134-aaf34280-2593-11e9-832e-09f128af7a17.jpg)
