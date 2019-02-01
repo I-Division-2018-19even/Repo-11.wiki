@@ -139,6 +139,10 @@ A breadboard is a construction base for prototyping of electronics.A modern sold
 ### **6.Jumper Wires**
 Jumper wires are conducting wires which are used to establish an electrical connection between two points in a circuit.The main purpose of these wires is to modify a circuit or to diagnose problem in a circuit.
 
+### **The Cost Estimated for Our Project**
+
+The rough cost estimation of our project is around 4000 Rs including all the components of arduino kit.
+
 
 ### References:
 
