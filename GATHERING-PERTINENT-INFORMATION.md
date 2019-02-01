@@ -49,7 +49,22 @@ The various components used for the construction of the bot were Arduino UNO,H-b
 ## 4) CNC- Machining
 
 CNC machinig is a process in which the machine makes movement based on the pre-programmed computer software input from the computer. This machine has vast applications and it is major manufacturing process. So, when the machine is activated then the programme will instruct the machine in making its movements.
-In CNC machining, movement is usually directed across X and Y axes. The tool, in turn, is positioned and guided via stepper or servo motors, which replicate exact movements as determined by the G-code. 
+In CNC machining, movement is usually directed across X and Y axes. The tool, in turn, is positioned and guided via stepper or servo motors, which replicate exact movements as determined by the G-code. [17]
+
+![cnc](https://user-images.githubusercontent.com/46894997/52139569-81f7ae00-2676-11e9-9747-fd5d62e93e65.jpg)
+
+The CNC machine can be applied in various fields:
+
+    * Embroidery machines
+    * Wood routers
+    * Turret punchers
+    * Wire-bending machines
+    * Foam cutters
+    * Laser cutters
+    * Cylindrical grinders
+    * 3D printers
+    * Glass cutters
+
 
 ## 5) Robotic Rangoli drawing
 
@@ -194,6 +209,8 @@ The rough cost estimation of our project is around 4000 Rs including all the com
 15. https://www.electricaltechnology.org/2016/12/stepper-motor-construction-types-and-modes-of-operation.html
 
 16. https://circuitdigest.com/article/servo-motor-basics
+
+17. https://astromachineworks.com/what-is-cnc-machining/
 
 
 
