@@ -1,4 +1,5 @@
 # **GATHERING PERTINENT INFORMATION**
+India is filled with a lot of traditions and we can find different tradition and culture in every part of the country. The most common tradition is to draw a rangoli in front of the house daily or on special occasions. Indian women can be called the expertise in drawing rangoli's. As the time and life style is changing people have become busy and they don't have enough time to draw rangoli drawing in front of the house. As time is changing the technology is developing to make the life of people easier. Rangoli is india's tradition and to save that tradition, a new machine can be developed which can draw rangoli and fill colour's in the design. This could help people to save time in drawing the rangoli.  
 
 ## **SOURCES**
   Blogs, technical websites, youtube.
@@ -115,6 +116,7 @@ The positioning of the IR LED and the IR Receiver is an important factor. When t
 ![IR SENSOR CIRCUIT](https://www.elprocus.com/wp-content/uploads/2015/01/IR-sensor-circuit-diagram-400x250.jpg)
 ### **5. Breadboard**
 A breadboard is a construction base for prototyping of electronics.A modern solderless breadboard socket consists of a perforated block of plastic with numerous tin plated phosphor bronze or nickel silver alloy spring clips under the perforations. The clips are often called tie points or contact points.
+
 ![breadboard](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Beginning.jpg/220px-Beginning.jpg)
 
 ### **6.Jumper Wires**
