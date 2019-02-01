@@ -1,4 +1,7 @@
 # **GATHERING PERTINENT INFORMATION**
+
+# **INTRODUCTION**
+
 India is filled with a lot of traditions and we can find different tradition and culture in every part of the country. The most common tradition is to draw a rangoli in front of the house daily or on special occasions. Indian women can be called the expertise in drawing rangoli's. As the time and life style is changing people have become busy and they don't have enough time to draw rangoli drawing in front of the house. As time is changing the technology is developing to make the life of people easier. Rangoli is india's tradition and to save that tradition, a new machine can be developed which can draw rangoli and fill colour's in the design. This could help people to save time in drawing the rangoli.  
 
 ## **SOURCES**
@@ -49,6 +52,20 @@ The various components used for the construction of the bot were Arduino UNO,H-b
 _FIG.4_
 
 The robotic arm was fixed with powder dropping gun and it is mounted on a base. So, when the design is uploaded the robotic arm moves in the required direction and drops the rangoli.
+
+## **DIY Projects Related to Project**
+
+### **Robotic Arm Joint**
+
+A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm, the arm may be the sum total of the mechanism or may be part of a more complex robot. The links of such a manipulator are connected by joints allowing either rotational motion (such as in an articulated robot) or translational (linear) displacement.The links of the manipulator can be considered to form a kinematic chain. The terminus of the kinematic chain of the manipulator is called the end effector and it is analogous to the human hand.
+
+The arm consists of varoius components such as Arduino UNO,servo motors,cardboards,potentiometer,power supply and capacitors.All the individual components are to be locked by servo motors thus they act as the robotic joints in the robotic arm while the Arduino UNO is used to control the servo motors.In this arm low torque servo motors are used for picking light weight objects.
+
+This Arduino Robotic Arm can be controlled by four Potentiometer attached to it, each potentiometer is used to control each servo. You can move these servos by rotating the pots to pick some object, with some practice you can easily pick and move the object from one place to another.Thus this can also be used for holding the rangoli nozzle whose opening and closing can be controlled by the servo motors.
+
+![robotic arm joint](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5bgdWm_Xzc6Ta0ypwNe7-ptrN9b-LbTUrDTzPvTqDsg9zLuoBLg)
+
+
 
 
 
