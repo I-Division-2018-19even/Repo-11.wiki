@@ -24,6 +24,15 @@ They are placing dots in a combination according to the size of rangoli and they
 The second method is by doing free hand drawing with hand using rangoli powder.
 These methods are not easy and it requires some practice and skills to do a perfect rangoli design. So, we can use technology and prepare automated rangoli drawing machine.
 
+*Disadvantages:*
+* Time consuming method
+* You should be an expert in drawing it.
+
+*Advantages:*
+* We can draw any kind of design as we wish
+* We can any number of colours.
+* We need not store rangoli powder.
+
 ## 2. Drawing Rangoli using XY-PLOTTER
 
 ![fig 2](https://user-images.githubusercontent.com/46894997/52061332-0fae9d00-2594-11e9-8402-ea64aeca91d2.jpg)
@@ -33,6 +42,18 @@ _FIG.2_
 The machine works by using the X and Y axis as its main axis. A powder releasing gun is considered as a point and with the help of X and Y co-ordinates the machine will move and drop the rangoli powder at the desired point. So continuous drop of powder at points will create the required rangoli design.
 
 The XY-plotter is controlled by a programmed arduino board. This method can be used to draw any design but the only constrain is it can be used to draw design in a fixed area and to draw large rangoli we need to build completely a new kind of device.
+
+*Advantages:*
+* It can create any deign as per the input.
+* It can be error free.
+* Reduces the time taken in drawing the design.
+
+*Disadvantages*
+* We need to store the rangoli powder.
+* It can draw design of fixed dimensions.
+* We cannot add colours if it is a complicated design.
+* The machine might not be portable.
+
 
 ## 3) Rangoli Drawing BOT 
 
@@ -46,6 +67,18 @@ The power dropping device is controlled by a servo motor which regulates the ope
 
 The various components used for the construction of the bot were Arduino UNO,H-bridge L298,battery,caster wheel,robot mount DC motors and servo motor.
 
+*Advantages*
+* Can draw design of any size
+* Can draw any kind of design.
+* Can draw the design in less time.
+* Machine is Portable
+
+*Disadvantages*
+* Difficult to instruct the path of the robot.
+* We cannot store large amount of colour.
+* We cannot store more colours.
+* Difficult to designs if the lines are close in distance.
+
 ## 4) CNC- Machining
 
 CNC machinig is a process in which the machine makes movement based on the pre-programmed computer software input from the computer. This machine has vast applications and it is major manufacturing process. So, when the machine is activated then the programme will instruct the machine in making its movements.
@@ -53,7 +86,7 @@ In CNC machining, movement is usually directed across X and Y axes. The tool, in
 
 ![cnc](https://user-images.githubusercontent.com/46894997/52139569-81f7ae00-2676-11e9-9747-fd5d62e93e65.jpg)
 
-The CNC machine can be applied in various fields:
+*The CNC machine can be applied in various fields:*
 
 * Embroidery machines
 * Wood routers
@@ -65,6 +98,16 @@ The CNC machine can be applied in various fields:
 * 3D printers
 * Glass cutters
 
+*Advantages:*
+* It is able to draw any kind of deign.
+* Easy to take input from the user.
+* It can be applied in different ways.
+* It will be able to draw even complicated designs if the lines are close in distance.
+
+*Disadvantages:*
+* We need to know basics of programming or having basic computer knowledge to operate the machine.
+* Machine might not be portable.
+
 
 ## 5) Robotic Rangoli drawing
 
@@ -72,6 +115,10 @@ The CNC machine can be applied in various fields:
 _FIG.4_
 
 The robotic arm was fixed with powder dropping gun and it is mounted on a base. So, when the design is uploaded the robotic arm moves in the required direction and drops the rangoli.
+
+*Advantages:*
+* 
+
 
 ## **DIY Projects Related to Project**
 
@@ -86,10 +133,7 @@ This Arduino Robotic Arm can be controlled by four Potentiometer attached to it,
 ![robotic arm joint](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5bgdWm_Xzc6Ta0ypwNe7-ptrN9b-LbTUrDTzPvTqDsg9zLuoBLg)
 
 
-
-
-
-## **The components needed for our project:**
+## **PRE-REQUISITES about the components we are using**
 The various components needed for our project are Arduino mega,cable,IR sensor,DC motor,channel relay,potentiometer,breadboard 440 pts,servo motor,stepper motor,stepper motor driver,wires etc.Some of the components are described below:
 ### **1. DC Motor** 
 A DC motor is a rotary electrical machine which converts electrical energy into mechanical energy.
