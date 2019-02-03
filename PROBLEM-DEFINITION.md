@@ -1,7 +1,10 @@
-#  Need Statement
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.
-**Designers**= Badduri Sai Sudheer Reddy, Ashutosh Pratap Singh, Ashwini Banagar, Bhagyalaxmi.
-**Clients**= Manikanta Sir
+# Problem Definition
+
+**Need Statement:** A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.
+
+**Designers:** Badduri Sai Sudheer Reddy, Ashutosh Pratap Singh, Ashwini Banagar, Bhagyalaxmi.
+
+**Clients=** Manikanta Sir
 
 #  Questions to Clients
 
