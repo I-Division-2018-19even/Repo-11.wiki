@@ -6,19 +6,19 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 Questions | Answers | Category
 -|-|-
 How many colors should it be able to handle? | It should handle multiple colors |objective
-How designs should be able to draw? | It should draw 3-4 designs |objective
-On What surface the rangoli is draw? | The rangoli should be drawn on smooth surface |objective
+How many designs should it be able to draw? | It should draw 3-4 designs |objective
+On what type of surface the rangoli should be drawn? | The rangoli should be drawn on smooth surface |objective
 Should the machine be portable? | Yes, the machine should be portable |objective
-Will the client choose the color? | It, depends on different situation |objective
+Will the client choose the colour? | It, depends on different situation |objective
 How much rangoli powder should the machine store? | As, much as possible it should store. |objective
 How long should the machine be able to run? | The machine should be able to run for 1 hour. |objective
 What size of the design should the machine draw? | The machine draw 33 X 22 cm of design |constraints
 Should the machine be stationary or have movement? | Yes, the machine should be stationery |constraints
 What is the budget of the machine? | The machine should be Rs. 4000 |constraints
-How many colors of rangoli powder should it store? | It should be able to store 3-4 colors |constraints
+How many colours of rangoli powder should it store? | It should be able to store 3-4 colors |constraints
 What should be the weight of the machine? | The machine should be within 3 kg’s | constraints
-Should the machine even add colors in the design? | It should draw design and add colors in them. |functions
-What kind of design should it be able to draw? | It should be able to draw geometric shapes |functions
+Should the machine even add colours in the design? | It should draw design and add colours in them. |functions
+What kind of design should it be able to draw? | It should be able to draw geometric shapes. |functions
 Should the robot even clean the rangoli drawn? | Yes, The robot should even clean the drawn rangoli |functions
 Will the user be able to choose the color? | It, depends on different situation. |functions
 Will the machine indicate after the completion of drawing? | A led will grow once the drawing is done|functions
@@ -57,35 +57,35 @@ Storage | 0 | 0 | 1 | 1 | *** | 1
 
 * 3-4 designs
 * Smooth surface
-* Run for 1 Hr
+* Run for 1 Hour
 * Store
 * Multiple colors
 * Portable
 
 # Version 1.1
 
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot, by drawing 3-4 designs on a smooth surface for 1 Hr by storing and using multiple colors and it should be easy to carry. 
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot, by drawing 3-4 designs on a smooth surface for 1 Hour by storing and using multiple colours and it should be easy to carry. 
 
 ## Identifying constraint.
 
 * The machine should cost 4000.
 * The machine draw 33 X 22 cm of design 
-* It should not exceed 3kgs of weight.
+* It should not exceed 3 kg of weight.
 * It should be able to store 3-4 colors.
 * The machine should be stationery.
 
 #  Version 1.2
 
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot, by drawing 3-4 designs on a smooth surface for 1 Hr by storing and using multiple colors and it should be easy to carry. The machine should be able to draw 33 X 22 cm design dimensions by using 3-4 colors and the machine should be stationary and it should weigh less than 3 kgs and it should cost Rs. 4000. 
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot, by drawing 3-4 designs on a smooth surface for 1 Hour by storing and using multiple colours and it should be easy to carry. The machine should be able to draw 33 X 22 cm design dimensions by using 3-4 colours and the machine should be stationary and it should weigh less than 3 kg and it should cost Rs. 4000. 
 
 ## Identifying functions
 
-* Draw design and add colors in them.
+* Draw design and add colours in them.
 * It should be able to draw geometric shapes.
 * The robot should even clean the drawn rangoli.
 * Indicate once the drawing is finished.
-* User can choose the color
+* User can choose the colour.
 
 # Version 1.3
 
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot, by drawing 3-4 designs on a smooth surface for 1 Hr by storing and using multiple colors and it should be easy to carry. The machine should be able to draw 33 X 22 cm design dimensions by using 3-4 colors and the machine should be stationary and it should weigh less than 3 kgs and it should cost Rs. 4000. The machine should draw geometric shapes and add color in them by asking the user and even clean the rangoli drawn and it should indicate once the machine finishes drawing.
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot, by drawing 3-4 designs on a smooth surface for 1 Hour by storing and using multiple colours and it should be easy to carry. The machine should be able to draw 33 X 22 cm design dimensions by using 3-4 colours and the machine should be stationary and it should weigh less than 3 kg and it should cost Rs. 4000. The machine should draw geometric shapes and add colour in them by asking the user and even clean the rangoli drawn and it should indicate once the machine finishes drawing.
