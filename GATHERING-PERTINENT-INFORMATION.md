@@ -55,15 +55,15 @@ In CNC machining, movement is usually directed across X and Y axes. The tool, in
 
 The CNC machine can be applied in various fields:
 
-    * Embroidery machines
-    * Wood routers
-    * Turret punchers
-    * Wire-bending machines
-    * Foam cutters
-    * Laser cutters
-    * Cylindrical grinders
-    * 3D printers
-    * Glass cutters
+* Embroidery machines
+* Wood routers
+* Turret punchers
+* Wire-bending machines
+* Foam cutters
+* Laser cutters
+* Cylindrical grinders
+* 3D printers
+* Glass cutters
 
 
 ## 5) Robotic Rangoli drawing
