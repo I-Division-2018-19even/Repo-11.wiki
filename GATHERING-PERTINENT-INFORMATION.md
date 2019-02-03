@@ -24,11 +24,11 @@ They are placing dots in a combination according to the size of rangoli and they
 The second method is by doing free hand drawing with hand using rangoli powder.
 These methods are not easy and it requires some practice and skills to do a perfect rangoli design. So, we can use technology and prepare automated rangoli drawing machine.
 
-*Disadvantages:*
+***Disadvantages:***
 * Time consuming method
 * You should be an expert in drawing it.
 
-*Advantages:*
+***Advantages:***
 * We can draw any kind of design as we wish
 * We can any number of colours.
 * We need not store rangoli powder.
@@ -43,12 +43,12 @@ The machine works by using the X and Y axis as its main axis. A powder releasing
 
 The XY-plotter is controlled by a programmed arduino board. This method can be used to draw any design but the only constrain is it can be used to draw design in a fixed area and to draw large rangoli we need to build completely a new kind of device.
 
-*Advantages:*
+***Advantages:***
 * It can create any deign as per the input.
 * It can be error free.
 * Reduces the time taken in drawing the design.
 
-*Disadvantages*
+***Disadvantages***
 * We need to store the rangoli powder.
 * It can draw design of fixed dimensions.
 * We cannot add colours if it is a complicated design.
@@ -67,13 +67,13 @@ The power dropping device is controlled by a servo motor which regulates the ope
 
 The various components used for the construction of the bot were Arduino UNO,H-bridge L298,battery,caster wheel,robot mount DC motors and servo motor.
 
-*Advantages*
+***Advantages***
 * Can draw design of any size
 * Can draw any kind of design.
 * Can draw the design in less time.
 * Machine is Portable
 
-*Disadvantages*
+***Disadvantages***
 * Difficult to instruct the path of the robot.
 * We cannot store large amount of colour.
 * We cannot store more colours.
@@ -86,7 +86,7 @@ In CNC machining, movement is usually directed across X and Y axes. The tool, in
 
 ![cnc](https://user-images.githubusercontent.com/46894997/52139569-81f7ae00-2676-11e9-9747-fd5d62e93e65.jpg)
 
-*The CNC machine can be applied in various fields:*
+**The CNC machine can be applied in various fields:**
 
 * Embroidery machines
 * Wood routers
@@ -98,13 +98,13 @@ In CNC machining, movement is usually directed across X and Y axes. The tool, in
 * 3D printers
 * Glass cutters
 
-*Advantages:*
+***Advantages:***
 * It is able to draw any kind of deign.
 * Easy to take input from the user.
 * It can be applied in different ways.
 * It will be able to draw even complicated designs if the lines are close in distance.
 
-*Disadvantages:*
+***Disadvantages:***
 * We need to know basics of programming or having basic computer knowledge to operate the machine.
 * Machine might not be portable.
 
@@ -116,8 +116,14 @@ _FIG.4_
 
 The robotic arm was fixed with powder dropping gun and it is mounted on a base. So, when the design is uploaded the robotic arm moves in the required direction and drops the rangoli.
 
-*Advantages:*
-* 
+***Advantages:***
+* It is Portable.
+* It can draw the designs with curves easily.
+
+***Disadvantages***
+* The machine cant draw all kinds of designs.
+* The machine is stationary
+* The machine cannot fill colours. 
 
 
 ## **DIY Projects Related to Project**
