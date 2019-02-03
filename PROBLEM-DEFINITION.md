@@ -1,7 +1,7 @@
-### Need Statement
+#  Need Statement
 A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot.
 
-### Questions to Clients
+#  Questions to Clients
 
 Questions | Answers | Category
 -|-|-
@@ -23,7 +23,7 @@ Should the robot even clean the rangoli drawn? | Yes, The robot should even clea
 Will the user be able to choose the color? | It, depends on different situation. |functions
 Will the machine indicate after the completion of drawing? | A led will grow once the drawing is done|functions
 
-### Observation and Literature survey
+#  Observation and Literature survey
 
 Observation  | Requirements
 -|-
@@ -34,3 +34,55 @@ Clean | We can add a brush and move it all over the design so that It cleans the
 Choose color | Add switches and input the required design.
 Indicator | LED are used to indicate once the drawing is completed.
 
+## Client‘s objectives:
+
+* It should be able to use multiple colors.
+* It should be able to draw 3-4 designs.
+* It will draw on smooth surface.
+* Machine should be portable.
+* Store more rangoli .
+
+### Pair-wise comparison Table
+
+Objectives | multiple colors | 3-4 designs | smooth surface | portable | Storage
+-|-|-|-|-|-
+multiple colors | *** | 0 | 0 | 1 | 1
+3-4 designs | 1 | *** | 0 | 1 | 1 
+smooth surface | 1 | 1 | *** | 1 | 0
+portable | 0 | 0 | 0 | *** | 0
+Storage | 0 | 0 | 1 | 1 | ***
+
+##  Ranking the Objectives
+
+* 3-4 designs
+* Smooth surface
+* Multiple colors
+* Store
+* Portable
+
+# Version 1.1
+
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot, by drawing 3-4 designs on a smooth surface by store and use multiple colors and it can be carried easily. 
+
+## Identifying constraint.
+
+* The machine should cost 4000.
+* The machine draw 33 X 22 cm of design 
+* It should not exceed 3kgs of weight.
+* It should be able to store 3-4 colors.
+* The machine should be stationery.
+
+#  Version 1.2
+
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot, by drawing 3-4 designs on a smooth surface by store and use multiple colors and it can be carried easily. The machine should be able to draw 33 X 22 cm design dimensions by using 3-4 colors and the machine should be stationary and it should weigh less than 3 kgs and it should cost Rs. 4000. 
+
+## Identifying functions
+
+* Draw design and add colors in them.
+* The machine should be able to run for 1 hour.
+* It should be able to draw geometric shapes.
+* The robot should even clean the drawn rangoli.
+
+# Version 1.3
+
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot, by drawing 3-4 designs on a smooth surface by store and use multiple colors and it can be carried easily. The machine should be able to draw 33 X 22 cm design dimensions by using 3-4 colors and the machine should be stationary and it should weigh less than 3 kgs and it should cost Rs. 4000. The boy should be able to draw and color continuously for 1 hour. The machine should draw geometric shapes and even clean the rangoli drawn.
