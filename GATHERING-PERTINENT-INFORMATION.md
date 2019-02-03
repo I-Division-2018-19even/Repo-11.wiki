@@ -149,7 +149,7 @@ An IR sensor consists of an IR LED and an IR photodiode; together they are calle
 
 ![ir sensor](https://qph.fs.quoracdn.net/main-qimg-bc230e20a836dd7e74fe2aeea78798fe.webp)
 
-fig.  
+  
 
 When the IR transmitter emits radiation, it reaches the object and some of the radiation reflects back to the IR receiver. Based on the intensity of the reception by the IR receiver, the output of the sensor is defined.
 ### **IR Sensor Circuit**
