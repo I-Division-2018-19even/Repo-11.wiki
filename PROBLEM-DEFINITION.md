@@ -10,12 +10,13 @@
 
 Questions | Answers | Category
 -|-|-
-Should the machine handle multiple colours? | Yes, it should handle multiple colors |objective
-How many designs should it be able to draw? | It should draw 3-4 designs |objective
+What kind of design should it be able to draw? | It should be able to draw geometrical designs. |objective
+Should the machine be able to adjust thickness of the rangoli powder? | It should be able to adjust according to the design | Objective
+Should the machine be interactive | Yes, it should be interactive | Objective
 On what type of surface the rangoli should be drawn? | The rangoli should be drawn on smooth surface |objective
 Should the machine be portable? | Yes, the machine should be portable |objective
-How much rangoli powder should the machine store? | As, much as possible it should store. |objective
-How long should the machine be able to run? | The machine should be able to run continuously for 1 hour. |objective
+How much rangoli powder should the machine store? | As, much as possible it should store. | Constrain
+How long should the machine be able to run? | The machine should be able to run continuously for 1 hour. |constraint
 What size of the design should the machine draw? | The machine should draw design of 32 cm X 22 cm dimensions |constraints
 Should the machine be stationary or have movement? | Yes, the machine should be stationery |constraints
 What is the budget of the machine? | The machine should be Rs. 4000 |constraints
