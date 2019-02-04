@@ -31,7 +31,7 @@ Will the machine indicate after the completion of drawing? | A LED will glow onc
 
 Observation  | Requirements
 -|-
-Based on the size of design | We can draw a design of 33 cm X 22 cm
+Based on the size of design | We should draw a design of 33 cm X 22 cm
 Based on the functioning time | Store powder sufficient for 1 hour.
 Based on the design  | It should be programmed to draw geometric designs.
 Cleaning the Rangoli drawn | We can add a brush and move it all over the design so that It cleans the drawing.
