@@ -31,7 +31,7 @@ Will the machine indicate after the completion of drawing? | A led will grow onc
 
 Observation  | Requirements
 -|-
-Colors | We can use a mechanism where it can change the powder and pour it in the rangoli design using different programming techniques.
+Based on the size of design | We can draw a design of 33 cm X 22 cm
 Run for 1 Hour | Store powder sufficient for 1 hour.
 Geometric  | Programmed for all geometric shapes.
 Clean | We can add a brush and move it all over the design so that It cleans the drawing.
