@@ -5,14 +5,14 @@
 India is filled with a lot of traditions and we can find different tradition and culture in every part of the country. The most common tradition is to draw a rangoli in front of the house daily or on special occasions. Indian women can be called the expertise in drawing rangoli's. As the time and life style is changing people have become busy and they don't have enough time to draw rangoli drawing in front of the house. As time is changing the technology is developing to make the life of people easier. Rangoli is india's tradition and to save that tradition, a new machine can be developed which can draw rangoli and fill colour's in the design. This could help people to save time in drawing the rangoli.  
 
 ## **SOURCES**
-  Blogs, technical websites, youtube, Instructables.
+  Blogs, technical websites, youtube.
 ## **Existing solution**
 
 ### 1. Hand Method and other techniques using rangoli gun.
 
 ![fig.1](https://user-images.githubusercontent.com/46894997/52060982-5bad1200-2593-11e9-86fc-49aba3c19dc6.jpg)
 
-_FIG.1_
+fig.1 RANGOLI GUN [18]
 
 This is the common method used by people to draw rangoli. They fill the gun with rangoli powder and from opening they drop rangoli powder and prepare a free-handed rangoli. 
 The most traditional part is using hand. They are two techniques followed while drawing with hand.
@@ -24,60 +24,28 @@ They are placing dots in a combination according to the size of rangoli and they
 The second method is by doing free hand drawing with hand using rangoli powder.
 These methods are not easy and it requires some practice and skills to do a perfect rangoli design. So, we can use technology and prepare automated rangoli drawing machine.
 
-***Disadvantages:***
-* Time consuming method
-* You should be an expert in drawing it.
-
-***Advantages:***
-* We can draw any kind of design as we wish
-* We can any number of colours.
-* We need not store rangoli powder.
-
 ## 2. Drawing Rangoli using XY-PLOTTER
 
 ![fig 2](https://user-images.githubusercontent.com/46894997/52061332-0fae9d00-2594-11e9-8402-ea64aeca91d2.jpg)
 
-_FIG.2_
+fig.2 XY PLOTTER [19]
 
 The machine works by using the X and Y axis as its main axis. A powder releasing gun is considered as a point and with the help of X and Y co-ordinates the machine will move and drop the rangoli powder at the desired point. So continuous drop of powder at points will create the required rangoli design.
 
 The XY-plotter is controlled by a programmed arduino board. This method can be used to draw any design but the only constrain is it can be used to draw design in a fixed area and to draw large rangoli we need to build completely a new kind of device.
 
-***Advantages:***
-* It can create any deign as per the input.
-* It can be error free.
-* Reduces the time taken in drawing the design.
-
-***Disadvantages***
-* We need to store the rangoli powder.
-* It can draw design of fixed dimensions.
-* We cannot add colours if it is a complicated design.
-* The machine might not be portable.
-
-
 ## 3) Rangoli Drawing BOT 
 
 ![fig 3](https://user-images.githubusercontent.com/46894997/52061252-e7bf3980-2593-11e9-8310-870b89e18c2f.jpg)
 
-_FIG.3_
+
+fig.3 RANGOLI DRAWING BOT [20]
 
 The aim of this rangoli drawing bot is to draw simple shapes on the floor.In this robot for drawing simple shapes arduino codes are written for the given shapes accordingly which enables the robot to draw a rangoli of the given shape by taking care of where to and where not to drop the rangoli powder.
 
 The power dropping device is controlled by a servo motor which regulates the opening of the valves of dropping gun for making a proper design.A vibrator is installed with the funnels for the continuous movement of the rangoli powder. A camera is placed above the bot which captures video and sends the frames to the computer,the computer processes the frames and guides the robot in aligning itself accordingly.Camera takes the image of the two patches of different colour on the bot and compares their centroid so that robot can be made parallel to the lines drawn and thus can be aligned properly.The bot can only draw simple shapes ,it can't draw complicated shapes.
 
 The various components used for the construction of the bot were Arduino UNO,H-bridge L298,battery,caster wheel,robot mount DC motors and servo motor.
-
-***Advantages***
-* Can draw design of any size
-* Can draw any kind of design.
-* Can draw the design in less time.
-* Machine is Portable
-
-***Disadvantages***
-* Difficult to instruct the path of the robot.
-* We cannot store large amount of colour.
-* We cannot store more colours.
-* Difficult to designs if the lines are close in distance.
 
 ## 4) CNC- Machining
 
@@ -86,7 +54,9 @@ In CNC machining, movement is usually directed across X and Y axes. The tool, in
 
 ![cnc](https://user-images.githubusercontent.com/46894997/52139569-81f7ae00-2676-11e9-9747-fd5d62e93e65.jpg)
 
-**The CNC machine can be applied in various fields:**
+fig.4 CNC DRAWING MACHINE [21]
+
+The CNC machine can be applied in various fields:
 
 * Embroidery machines
 * Wood routers
@@ -98,33 +68,14 @@ In CNC machining, movement is usually directed across X and Y axes. The tool, in
 * 3D printers
 * Glass cutters
 
-***Advantages:***
-* It is able to draw any kind of deign.
-* Easy to take input from the user.
-* It can be applied in different ways.
-* It will be able to draw even complicated designs if the lines are close in distance.
-
-***Disadvantages:***
-* We need to know basics of programming or having basic computer knowledge to operate the machine.
-* Machine might not be portable.
-
 
 ## 5) Robotic Rangoli drawing
 
-![fig4](https://user-images.githubusercontent.com/46894997/52061134-aaf34280-2593-11e9-832e-09f128af7a17.jpg)
-_FIG.4_
+![fig5](https://user-images.githubusercontent.com/46894997/52061134-aaf34280-2593-11e9-832e-09f128af7a17.jpg)
+
+fig.5_ROBOTIC RANGOLI DRAWING [22]
 
 The robotic arm was fixed with powder dropping gun and it is mounted on a base. So, when the design is uploaded the robotic arm moves in the required direction and drops the rangoli.
-
-***Advantages:***
-* It is Portable.
-* It can draw the designs with curves easily.
-
-***Disadvantages***
-* The machine cant draw all kinds of designs.
-* The machine is stationary
-* The machine cannot fill colours. 
-
 
 ## **DIY Projects Related to Project**
 
@@ -138,66 +89,78 @@ This Arduino Robotic Arm can be controlled by four Potentiometer attached to it,
 
 ![robotic arm joint](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5bgdWm_Xzc6Ta0ypwNe7-ptrN9b-LbTUrDTzPvTqDsg9zLuoBLg)
 
+fig.6 ROBOTIC ARM JOINT [23]
 
-## **PRE-REQUISITES about the components we are using**
+
+
+
+
+## **The components needed for our project:**
 The various components needed for our project are Arduino mega,cable,IR sensor,DC motor,channel relay,potentiometer,breadboard 440 pts,servo motor,stepper motor,stepper motor driver,wires etc.Some of the components are described below:
-### **1. DC Motor** 
+### **1. Arduino**
+An Arduino is actually a microcontroller based kit which is used  in communications and in controlling or operating many devices.It is based on the ATmega2560(datasheet) and contains everything to support the microcontroller.It can be used very easily by connecting it to a computer through USB cable.
+### **2. DC Motor** 
 A DC motor is a rotary electrical machine which converts electrical energy into mechanical energy.
 
-### **1.1. Working Principle Of DC Motor**
+### **2.1. Working Principle Of DC Motor**
 The principle of working of a DC motor is that whenever a current carrying conductor is placed in a magnetic field ,it experience a mechanical force.The direction of this force is given by Fleming's Left Hand Rule.
 
 ![dc](https://www.elprocus.com/wp-content/uploads/2013/10/How-Brushless-DC-Motors-Work.png)
 
-fig. [8]
+fig.7 DC MOTOR [8]
 
-### **1.2. Construction of DC Motor**
+### **2.2. Construction of DC Motor**
 A DC motor is constructed with various components like stator,rotor,yoke,brushes,poles,armature windings,commutator and field windings.
 A stator is the static part of the DC machine that houses the field windings and receives the supply while rotor is the rotating part of the DC machine that brings about the mechanical rotations.All the above mentioned parts put together make up the total construction of DC motor.
 
 ![DC MOTOR PARTS](https://www.electrical4u.com/wp-content/uploads/dc-motor-parts.jpg)
 
+fig 8.DC MOTOR PARTS [24]
 
 
-### **2. Servo Motor**
+
+### **3. Servo Motor**
 
 A servo motor is an electrical device which can push or rotate an object with great precision. If you want to rotate and object at some specific angles or distance, then you use servo motor. It is just made up of simple motor which run through servo mechanism.If motor is used is DC powered then it is called DC servo motor, and if it is AC powered motor then it is called AC servo motor. We can get a very high torque servo motor in a small and light weight packages.
 
 ![sevo motor](http://www.shopathomes.co/1016-large_default/s3003-servo-motor.jpg)
 
-fig.[9]
+fig.9 SERVO MOTOR [9]
 
-### **2.1. Working Principle Of Servo Motor**
+### **3.1. Working Principle Of Servo Motor**
 
 The Servo Motor basically consists of a DC Motor, a Gear system, a position sensor and a control circuit. The DC motors get powered from a battery and run at high speed and low torque. The Gear and shaft assembly connected to the DC motors lower this speed into sufficient speed and higher torque. The position sensor senses the position of the shaft from its definite position and feeds the information to the control circuit. The control circuit accordingly decodes the signals from the position sensor and compares the actual position of the motors with the desired position and accordingly controls the direction of rotation of the DC motor to get the required position. The Servo Motor generally requires DC supply of 4.8 V to 6 V.
 
-### **3.Stepper Motor**
+### **4.Stepper Motor**
 A stepper motor is a brushless,synchronous electro mechanical device which converts electrical power into mechanical power and can divide a full rotation into an expansive number of steps. It's position can be controlled accurately without any feedback mechanism, as long as the motor is carefully sized to the application. Stepper motors are similar to switched reluctance motors. [14]
 
 ![Stepper Motor](https://www.electricaltechnology.org/wp-content/uploads/2016/12/Stepper-motor-winding-300x243.jpg)
 
-fig.[10]
+fig.10 STEPPER MOTOR [10]
 
-### **3.1. Working Principle Of Stepper Motor**
+### **4.1. Working Principle Of Stepper Motor**
 The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles. Due to the force of attraction and repulsion between permanent magnet rotor poles and stator poles, the rotor starts moving up to the position for which pulses are given to the stator. [15] [16]
 
 ![stepper motor diagram](https://qph.fs.quoracdn.net/main-qimg-73cef85fae6164ebb40e5fe38f0bc680)
-fig.[11]
 
-### **4.IR Sensor**
+fig.11 STEPPER MOTOR [11]
+
+### **5.IR Sensor**
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These sensors measure only infrared radiation,rather than emitting it that is called as a passive IR sensor.All objects radiate some infrared radiations which are not visible to human eye thus these sensor can detect those radiations easily. [5]
-### **4.1.Types of IR Sensor**
+### **5.1.Types of IR Sensor**
 Infrared sensors can be passive or active. Passive infrared sensors are basically Infrared detectors. Passive infrared sensors do not use any infrared source and detects energy emitted by obstacles in the field of view. They are of two types: quantum and thermal. Thermal infrared sensors use infrared energy as the source of heat and are independent of wavelength. Thermocouples, pyroelectric detectors and bolometers are the common types of thermal infrared detectors.
 
 Quantum type infrared detectors offer higher detection performance and are faster than thermal type infrared detectors. The photosensitivity of quantum type detectors is wavelength dependent. Quantum type detectors are further classified into two types: intrinsic and extrinsic types. Intrinsic type quantum detectors are photoconductive cells and photovoltaic cells.
 
 Active infrared sensors consist of two elements: infrared source and infrared detector. Infrared sources include an LED or infrared laser diode. Infrared detectors include photodiodes or phototransistors. The energy emitted by the infrared source is reflected by an object and falls on the infrared detector. [5]
 
-### **4.2.Principle of working of IR sensor**
+### **5.2.Principle of working of IR sensor**
 
 An IR sensor consists of an IR LED and an IR photodiode; together they are called as Photo – Coupler or Opto – Coupler.
 
 ![ir sensor](https://qph.fs.quoracdn.net/main-qimg-bc230e20a836dd7e74fe2aeea78798fe.webp)
+
+fig.12 IR SENSOR PRINCIPLE
 
   
 
@@ -212,12 +175,15 @@ When the light emitted by the IR LED is incident on the photodiode after hitting
 The positioning of the IR LED and the IR Receiver is an important factor. When the IR LED is held directly in front of the IR receiver, this setup is called Direct Incidence. In this case, almost the entire radiation from the IR LED will fall on the IR receiver. Hence there is a line of sight communication between the infrared transmitter and the receiver. If an object falls in this line, it obstructs the radiation from reaching the receiver either by reflecting the radiation or absorbing the radiation. [5]
 
 ![IR SENSOR CIRCUIT](https://www.elprocus.com/wp-content/uploads/2015/01/IR-sensor-circuit-diagram-400x250.jpg)
-fig. [6]
+
+fig.13 IR SENSOR CIRCUIT [6]
+
 ### **5. Breadboard**
 A breadboard is a construction base for prototyping of electronics.A modern solderless breadboard socket consists of a perforated block of plastic with numerous tin plated phosphor bronze or nickel silver alloy spring clips under the perforations. The clips are often called tie points or contact points.
 
 ![breadboard](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Beginning.jpg/220px-Beginning.jpg)
-fig,[12]
+
+fig.13 BREADBOARD [12]
 
 ### **6.Jumper Wires**
 Jumper wires are conducting wires which are used to establish an electrical connection between two points in a circuit.The main purpose of these wires is to modify a circuit or to diagnose problem in a circuit.
@@ -262,7 +228,16 @@ The rough cost estimation of our project is around 4000 Rs including all the com
 
 17. https://astromachineworks.com/what-is-cnc-machining/
 
+18. https://user-images.githubusercontent.com/46894997/52060982-5bad1200-2593-11e9-86fc-49aba3c19dc6.jpg
 
+19 .https://user-images.githubusercontent.com/46894997/52061332-0fae9d00-2594-11e9-8402-ea64aeca91d2.jpg
 
+20. https://user-images.githubusercontent.com/46894997/52061252-e7bf3980-2593-11e9-8310-870b89e18c2f.jpg
 
+21. https://user-images.githubusercontent.com/46894997/52139569-81f7ae00-2676-11e9-9747-fd5d62e93e65.jpg
 
+22. https://user-images.githubusercontent.com/46894997/52061134-aaf34280-2593-11e9-832e-09f128af7a17.jpg
+
+23. https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5bgdWm_Xzc6Ta0ypwNe7-ptrN9b-LbTUrDTzPvTqDsg9zLuoBLg
+
+24. https://www.electrical4u.com/wp-content/uploads/dc-motor-parts.jpg
