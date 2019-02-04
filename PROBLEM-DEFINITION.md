@@ -14,7 +14,6 @@ How many colors should it be able to handle? | It should handle multiple colors 
 How many designs should it be able to draw? | It should draw 3-4 designs |objective
 On what type of surface the rangoli should be drawn? | The rangoli should be drawn on smooth surface |objective
 Should the machine be portable? | Yes, the machine should be portable |objective
-Will the client choose the colour? | It, depends on different situation |objective
 How much rangoli powder should the machine store? | As, much as possible it should store. |objective
 How long should the machine be able to run? | The machine should be able to run for 1 hour. |objective
 What size of the design should the machine draw? | The machine draw 33 X 22 cm of design |constraints
@@ -50,20 +49,21 @@ Indicator | LED are used to indicate once the drawing is completed.
 
 ### Pair-wise comparison Table
 
-Objectives | multiple colors | 3-4 designs | smooth surface | portable | Storage| Run for 1 Hr
--|-|-|-|-|-|-
-multiple colors | *** | 0 | 0 | 1 | 1 | 0
-3-4 designs | 1 | *** | 0 | 1 | 1 | 1
-smooth surface | 1 | 1 | *** | 1 | 0 | 1
-portable | 0 | 0 | 0 | *** | 0 | 0
-Storage | 0 | 0 | 1 | 1 | *** | 1
+Objectives | multiple colors | 3-4 designs | smooth surface | portable | Storage| Run for 1 Hr|score
+-|-|-|-|-|-|-|-
+multiple colors | *** | 0 | 0 | 1 | 1 | 0| 2
+3-4 designs | 1 | *** | 0 | 1 | 1 | 1 | 4
+smooth surface | 1 | 1 | *** | 1 | 0 | 1 | 4
+portable | 0 | 0 | 0 | *** | 0 | 0 | 0 
+Storage | 0 | 0 | 1 | 1 | *** | 1 | 3
+Run for 1 Hr| 1 | 0 | 0 | 1 | 0 | *** | 2
 
 ##  Ranking the Objectives
 
 * 3-4 designs
 * Smooth surface
-* Run for 1 Hour
-* Store
+* storage
+* Run for 1 hr.
 * Multiple colors
 * Portable
 
