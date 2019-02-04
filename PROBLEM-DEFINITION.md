@@ -11,10 +11,10 @@
 Questions | Answers | Category
 -|-|-
 What kind of design should it be able to draw? | It should be able to draw geometrical designs. |objective
-Should the machine be able to adjust thickness of the rangoli powder? | It should be able to adjust according to the design | Objective
 Should the machine be interactive | Yes, it should be interactive | Objective
 On what type of surface the rangoli should be drawn? | The rangoli should be drawn on smooth surface |objective
 Should the machine be portable? | Yes, the machine should be portable |objective
+What should be the power source for the machine? | It should work on external power source. | Objective
 How much rangoli powder should the machine store? | As, much as possible it should store. | Constrain
 How long should the machine be able to run? | The machine should be able to run continuously for 1 hour. |constraint
 What size of the design should the machine draw? | The machine should draw design of 32 cm X 22 cm dimensions |constraints
@@ -41,36 +41,35 @@ Based on the interaction with user | LED are used to indicate once the drawing i
 
 ## Client‘s objectives:
 
-* It should be able to use multiple colors.
-* It should be able to draw 3-4 designs.
+* It should draw geometric designs.
+* it should be interactive.
 * It will draw on smooth surface.
 * Machine should be portable.
-* Store more rangoli.
-* The machine should be able to run continuously for 1 hour.
+* Work on external power source.
 
 ### Pair-wise comparison Table
 
-Objectives | multiple colors | 3-4 designs | smooth surface | portable | Storage| Run for 1 Hr|score
--|-|-|-|-|-|-|-
-multiple colors | *** | 0 | 0 | 1 | 1 | 0| 2
-3-4 designs | 1 | *** | 0 | 1 | 1 | 1 | 4
-smooth surface | 1 | 1 | *** | 1 | 0 | 1 | 4
+Objectives |geometric designs |interactive | smooth surface | portable |external power source |score
+-|-|-|-|-|-|-
+geometric designs  | *** | 1 | 1 | 0 | 1 | 3
+interactive| 0 | *** | 1| 1| 0 | 2
+smooth surface | 0 | 1 | *** | 1 | 1 |3
 portable | 0 | 0 | 0 | *** | 0 | 0 | 0 
-Storage | 0 | 0 | 1 | 1 | *** | 1 | 3
-Run for 1 Hr| 1 | 0 | 0 | 1 | 0 | *** | 2
+external power source | 1 | 1 | 0| 1 | *** | 3
+
 
 ##  Ranking the Objectives
 
-* 3-4 designs
+* Geometric Designs
 * Smooth surface
-* storage
-* Run for 1 hr.
-* Multiple colors
+* External Power Source
+* Interactive
 * Portable
+
 
 # Version 1.1
 
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot, by drawing 3-4 designs on a smooth surface for 1 Hour continuously by storing and using multiple colours and it should be easy to carry. 
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with an interactive robot, by drawing geometric designs on a smooth surface using external power source and it should be portable.
 
 ## Identifying constraint.
 
@@ -82,7 +81,7 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 
 #  Version 1.2
 
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot, by drawing 3-4 designs on a smooth surface for 1 Hour continuously by storing and using multiple colours and it should be easy to carry. The machine should be able to draw 33 X 22 cm design dimensions by using 3-4 colours and the machine should be stationary and it should weigh less than 3 kg and it should cost Rs. 4000. 
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with an interactive robot, by drawing geometric designs on a smooth surface using external power source and it should be portable. The machine should be able to draw 33 X 22 cm design dimensions by using 3-4 colours and the machine should be stationary and it should weigh less than 3 kg and it should cost Rs. 4000. 
 
 ## Identifying functions
 
@@ -94,4 +93,4 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 
 # Version 1.3
 
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with a robot, by drawing 3-4 designs on a smooth surface for 1 Hour continuously by storing and using multiple colours and it should be easy to carry. The machine should be able to draw 33 X 22 cm design dimensions by using 3-4 colours and the machine should be stationary and it should weigh less than 3 kg and it should cost Rs. 4000. The machine should draw geometric shapes and add colour in them by asking the user and even clean the rangoli drawn and it should indicate once the machine finishes drawing.
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with an interactive robot, by drawing geometric designs on a smooth surface using external power source and it should be portable. The machine should be able to draw 33 X 22 cm design dimensions by using 3-4 colours and the machine should be stationary and it should weigh less than 3 kg and it should cost less than Rs. 4000. The machine should draw geometric shapes and add colour in them by asking the user and even clean the rangoli drawn and it should indicate once the machine finishes drawing.
