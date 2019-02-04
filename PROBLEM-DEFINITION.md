@@ -10,7 +10,7 @@
 
 Questions | Answers | Category
 -|-|-
-How many colors should it be able to handle? | It should handle multiple colors |objective
+Should the machine handle multiple colours? | Yes, it should handle multiple colors |objective
 How many designs should it be able to draw? | It should draw 3-4 designs |objective
 On what type of surface the rangoli should be drawn? | The rangoli should be drawn on smooth surface |objective
 Should the machine be portable? | Yes, the machine should be portable |objective
