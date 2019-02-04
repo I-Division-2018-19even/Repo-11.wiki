@@ -15,7 +15,7 @@ How many designs should it be able to draw? | It should draw 3-4 designs |object
 On what type of surface the rangoli should be drawn? | The rangoli should be drawn on smooth surface |objective
 Should the machine be portable? | Yes, the machine should be portable |objective
 How much rangoli powder should the machine store? | As, much as possible it should store. |objective
-How long should the machine be able to run? | The machine should be able to run for 1 hour. |objective
+How long should the machine be able to run? | The machine should be able to run continuously for 1 hour. |objective
 What size of the design should the machine draw? | The machine draw 33 X 22 cm of design |constraints
 Should the machine be stationary or have movement? | Yes, the machine should be stationery |constraints
 What is the budget of the machine? | The machine should be Rs. 4000 |constraints
