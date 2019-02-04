@@ -45,7 +45,7 @@ Based on the interaction with user | LED are used to indicate once the drawing i
 * It will draw on smooth surface.
 * Machine should be portable.
 * Store more rangoli.
-* The machine should be able to run for 1 hour.
+* The machine should be able to run continuously for 1 hour.
 
 ### Pair-wise comparison Table
 
