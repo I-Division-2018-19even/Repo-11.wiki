@@ -24,8 +24,8 @@ What should be the weight of the machine? | The machine should be within 3 kg’
 Should the machine even add colours in the design? | It should draw design and add colours in them. |functions
 What kind of design should it be able to draw? | It should be able to draw geometric shapes. |functions
 Should the robot even clean the rangoli drawn? | Yes, The robot should even clean the drawn rangoli |functions
-Will the user be able to choose the color? | It, depends on different situation. |functions
-Will the machine indicate after the completion of drawing? | A led will grow once the drawing is done|functions
+Will the user be able to choose the color? | It depends on different situation. |functions
+Will the machine indicate after the completion of drawing? | A LED will glow once the drawing is done|functions
 
 #  Observation and Literature survey
 
