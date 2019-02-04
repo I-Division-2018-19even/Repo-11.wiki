@@ -32,11 +32,11 @@ Will the machine indicate after the completion of drawing? | A led will grow onc
 Observation  | Requirements
 -|-
 Based on the size of design | We can draw a design of 33 cm X 22 cm
-Run for 1 Hour | Store powder sufficient for 1 hour.
-Geometric  | Programmed for all geometric shapes.
-Clean | We can add a brush and move it all over the design so that It cleans the drawing.
-Choose color | Add switches and input the required design.
-Indicator | LED are used to indicate once the drawing is completed.
+Based on the functioning time | Store powder sufficient for 1 hour.
+Based on the design  | It should be programmed to draw geometric designs.
+Cleaning the Rangoli drawn | We can add a brush and move it all over the design so that It cleans the drawing.
+Based on adding the colour | Add switches and input the required colour.
+Based on the interaction with user | LED are used to indicate once the drawing is completed.
 
 ## Client‘s objectives:
 
