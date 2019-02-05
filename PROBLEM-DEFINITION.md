@@ -4,17 +4,18 @@
 
 **Designers:** Badduri Sai Sudheer Reddy (947), Ashutosh Pratap Singh (913), Ashwini Banagar (914), Bhagyalakshmi (952).
 
-**Clients=** Manikanta Sir
+**Clients:** Manikanta Sir
 
 #  Questions to Clients
 
 Questions | Answers | Category
 -|-|-
-What kind of design should it be able to draw? | It should be able to draw geometrical designs. |objective
+What kind of design should it be able to draw? | It should be able to draw geometrical designs. |Objective
 Should the machine be interactive | Yes, it should be interactive | Objective
-On what type of surface the rangoli should be drawn? | The rangoli should be drawn on smooth surface |objective
-Should the machine be portable? | Yes, the machine should be portable |objective
+Which age group of people will use the machine? | The machine should be user friendly so that it can be used by all people above age 10 years. |Objective
+Should the machine be portable? | Yes, the machine should be portable |Objective
 What should be the power source for the machine? | It should work on external power source. | Objective
+Should the machine be attractive? |Yes the machine should be attractive.|Objective
 How much rangoli powder should the machine store? | As, much as possible it should store. | Constrain
 How long should the machine be able to run? | The machine should be able to run continuously for 1 hour. |constraint
 What size of the design should the machine draw? | The machine should draw design of 32 cm X 22 cm dimensions |constraints
@@ -43,7 +44,7 @@ Based on the interaction with user | LED are used to indicate once the drawing i
 
 * It should draw geometric designs.
 * it should be interactive.
-* It will draw on smooth surface.
+* It should be user friendly.
 * Machine should be portable.
 * Work on external power source.
 
@@ -53,7 +54,7 @@ Objectives |geometric designs |interactive | smooth surface | portable |external
 -|-|-|-|-|-|-
 geometric designs  | *** | 1 | 1 | 0 | 1 | 3
 interactive| 0 | *** | 1| 1| 0 | 2
-smooth surface | 0 | 1 | *** | 1 | 1 |3
+user friendly | 0 | 1 | *** | 1 | 1 |3
 portable | 0 | 0 | 0 | *** | 0 | 0 | 0 
 external power source | 1 | 1 | 0| 1 | *** | 3
 
