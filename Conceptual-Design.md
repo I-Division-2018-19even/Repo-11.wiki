@@ -12,9 +12,9 @@
 Steps|User Actions | system behavior|
 -|-|-|
 1||Indicate if powder is empty|
-2|Load ingredients||
-3||Accept ingredients|
-4||Store ingredients|
+2|Load Powder||
+3||Accept powder|
+4||Store powder|
 
 ### Design Input
 Steps|User Actions | system behavior|
@@ -58,6 +58,12 @@ Steps|User Actions | system behavior|
 |8|Motor driver expanstion|Motor Drivers|cnc shield|- |- |
 |9|indication|Buzzer|LED|Tune|Siren|
 |10|power supply|Ac supply|Dc supply|conventional source(sunlight)|power supply through adapter| 
+
+# Conceptual Models
+### conceptual design 1:
+
+![CM1](https://user-images.githubusercontent.com/46894997/52657106-e4299c00-2f1d-11e9-9ba5-9457d7795343.jpg)
+
 
 
 
