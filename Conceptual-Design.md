@@ -54,10 +54,10 @@ Steps|User Actions | system behavior|
 |4|pen shape|cylidrical|conical|broad tipped cylidrical|short tipped cylindrical|
 |5|pen tip design|round tip|broad tip|cross tip|oval topped tip|
 |6|pen movement|X-Y plane|step wise|uniform|- |
-|7|image input|inkspace|autodesk fusion 360|- |- |
+|7|image input and processing|inkspace|autodesk fusion 360|- |- |
 |8|Motor driver expanstion|Motor Drivers|cnc shield|- |- |
-|9|indication|Buzzer|LED|Tune|Siren|
-|10|power supply|Ac supply|Dc supply|conventional source(sunlight)|power supply through adapter| 
+|9|indication|Buzzer|LED|Display|Bluetooth notification|
+ 
 
 # Conceptual Models
 ### conceptual design 1:
