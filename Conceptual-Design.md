@@ -1,5 +1,5 @@
 # Black Box
-![Black Box](https://user-images.githubusercontent.com/46894997/52647205-48426500-2f0a-11e9-875e-24e9c9c714ba.png)
+![black box](https://user-images.githubusercontent.com/46894997/52654232-97db5d80-2f17-11e9-8a06-a170dc9925a2.png)
 
 # List of main functions:
 * Draw Geometric designs.
