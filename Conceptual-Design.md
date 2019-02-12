@@ -7,6 +7,43 @@
 * indicate after completion.
 * Cleaning the Rangoli drawn.
 
+# User interaction System
+### Storage
+Steps|User Actions | system behavior|
+-|-|-|
+1||Indicate if powder is empty|
+2|Load ingredients||
+3||Accept ingredients|
+4||Store ingredients|
+
+### Design Input
+Steps|User Actions | system behavior|
+-|-|-|
+1|Give the design to the computer||
+2||Accept design and generate code|
+3||Upload the code|
+
+### Drawing
+Steps|User Actions | system behavior|
+-|-|-|
+1| Enter the required colour||
+2||Accepts the input|
+3||Adjust the colour dropping pen|
+4||Design is drawn|
+
+### Cleaning
+Steps|User Actions | system behavior|
+-|-|-|
+1||Indicates that design is drawn|
+2|Input if cleaning is required||
+3||Accepts input|
+4||Cleans the drawing|
+
+
+
+
+
+
 
 # Functional Tree
 ![Function tree](https://user-images.githubusercontent.com/46894997/52640315-3c4fa680-2efc-11e9-85ab-7c31da9f127b.png)
