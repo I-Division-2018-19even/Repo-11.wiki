@@ -1,3 +1,6 @@
+# Problem Definition
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with an interactive robot. The machine should draw accurate rangoli and work automatically, it should be user-friendly and portable. The machine should be able to draw 33 X 22 cm design dimensions by using 2-3 colours and the machine should be stationary and it should weigh less than 3 kg and it should cost less than Rs. 4000. The machine should draw geometric shapes using different colours by asking the user and even clean the rangoli drawn and it should indicate once the machine finishes drawing.
+
 # Black Box
 ![black box](https://user-images.githubusercontent.com/46894997/52654232-97db5d80-2f17-11e9-8a06-a170dc9925a2.png)
 
