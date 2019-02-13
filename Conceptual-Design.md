@@ -52,7 +52,7 @@ Steps|User Actions | system behavior|
 |Sl.no|Function|mean 1|mean 2|mean 3|mean 4|
 |-----|--------|------|------|------|------|
 |1|micro controller|arduino|raspberri|ARM processor|NXP|
-|2|Actuation of movement of printing mechanism|Belt and pulley mechanism| Rack and Pinion mechanism|Slider crank Mechanism |couple mechanism|
+|2|Actuation of movement of printing mechanism|Belt and pulley mechanism| Rack and Pinion mechanism|Slider crank Mechanism |4-bar mechanism|
 |3|storage unit|cylindrical|cuboidal|Büchner funnel|Tray-shaped|
 |4|pen shape|cylidrical|conical|broad tipped cylidrical|short tipped cylindrical|
 |5|pen tip design|round tip|broad tip|cross tip|oval topped tip|
