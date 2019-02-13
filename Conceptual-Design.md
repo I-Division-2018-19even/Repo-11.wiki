@@ -43,22 +43,22 @@ Steps|User Actions | system behavior|
 4||Cleans the drawing|
 
 # Functional Tree
-![Function tree](https://user-images.githubusercontent.com/46894997/52640315-3c4fa680-2efc-11e9-85ab-7c31da9f127b.png)
+![Function tree](https://user-images.githubusercontent.com/46894997/52687477-1c5dc880-2f78-11e9-9939-e047aba22c25.png)
 
 # Glass Box Representation
 ![glass_box](https://user-images.githubusercontent.com/46894997/52685125-9db05d80-2f6e-11e9-8971-b4a6fcff7a48.png)
 # Morphological Chart
 |Sl.no|Function|mean 1|mean 2|mean 3|mean 4|
 |-----|--------|------|------|------|------|
-|1|micro controller|arduino|raspberri|ARM processor|-|
-|2|Actuation of movement of printing mechanism|Belt and pulley mechanism| Rack and Pinion mechanism|Slider crank Mechanism |4-bar mechanism|
-|3|storage unit|cylindrical|cuboidal|Büchner funnel|Tray-shaped|
-|4|pen shape|cylidrical|conical|broad tipped cylidrical|short tipped cylindrical|
-|5|pen tip design|round tip|broad tip|cross tip|oval topped tip|
-|6|pen movement|X-Y plane|step wise|uniform|- |
-|7|image input and processing|inkspace|autodesk fusion 360|- |- |
-|8|Motor driver expanstion|Motor Drivers|cnc shield|- |- |
-|9|indication|Buzzer|LED|Display|Bluetooth notification|
+|1|image input and processing|inkspace|autodesk fusion 360|pre-defined programme |- |
+|2|Movement of the pen|Belt and pulley mechanism| Rack and Pinion mechanism|Slider crank Mechanism |4-bar mechanism|
+|3|Choosing colour|switches|Manually adjusting|Bluetooth signal|-|
+|4|Storage|cylidrical|conical|broad tipped cylidrical|short tipped cylindrical|
+|5| tip design|round tip|broad tip|cross tip|oval topped tip|
+|6| Indication| LED | Buzzer | Display | Bluetooth Notification |
+|7| Cleaning| Brush | Roller | Spray Water|-|
+
+
  
 
 # Conceptual Models
