@@ -21,7 +21,7 @@ How long should the machine be able to run? | The machine should be able to run 
 What size of the design should the machine draw? | The machine should draw design of 32 cm X 22 cm dimensions |constraints
 Should the machine be stationary or have movement? | Yes, the machine should be stationery |constraints
 What is the budget of the machine? | The machine should be Rs. 4000 |constraints
-How many colours of rangoli powder should it store? | It should be able to store 3-4 colors |constraints
+How many colours of rangoli powder should it store? | It should be able to store 2-3 colors |constraints
 What should be the weight of the machine? | The machine should be within 3 kg’s | constraints
 Should the machine even add colours in the design? | It should draw design and add colours in them. |functions
 What kind of design should it be able to draw? | It should be able to draw geometric shapes. |functions
@@ -77,12 +77,12 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 * The machine should cost 4000.
 * The machine draw 33 X 22 cm of design 
 * It should not exceed 3 kg of weight.
-* It should be able to store 3-4 colors.
+* It should be able to store 2-3 colors.
 * The machine should be stationery.
 
 #  Version 1.2
 
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with an interactive robot. The machine should draw accurate rangoli and work automatically, it should be user-friendly and portable. The machine should be able to draw 33 X 22 cm design dimensions by using 3-4 colours and the machine should be stationary and it should weigh less than 3 kg and it should cost Rs. 4000. 
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with an interactive robot. The machine should draw accurate rangoli and work automatically, it should be user-friendly and portable. The machine should be able to draw 33 X 22 cm design dimensions by using 2-3 colours and the machine should be stationary and it should weigh less than 3 kg and it should cost Rs. 4000. 
 
 ## Identifying functions
 
@@ -94,4 +94,4 @@ A boy in an upcoming Rangoli competition wants to show his talent of creating Ra
 
 # Version 1.3
 
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with an interactive robot. The machine should draw accurate rangoli and work automatically, it should be user-friendly and portable. The machine should be able to draw 33 X 22 cm design dimensions by using 3-4 colours and the machine should be stationary and it should weigh less than 3 kg and it should cost less than Rs. 4000. The machine should draw geometric shapes and add colour in them by asking the user and even clean the rangoli drawn and it should indicate once the machine finishes drawing.
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with an interactive robot. The machine should draw accurate rangoli and work automatically, it should be user-friendly and portable. The machine should be able to draw 33 X 22 cm design dimensions by using 2-3 colours and the machine should be stationary and it should weigh less than 3 kg and it should cost less than Rs. 4000. The machine should draw geometric shapes and add colour in them by asking the user and even clean the rangoli drawn and it should indicate once the machine finishes drawing.
