@@ -46,8 +46,7 @@ Steps|User Actions | system behavior|
 ![Function tree](https://user-images.githubusercontent.com/46894997/52640315-3c4fa680-2efc-11e9-85ab-7c31da9f127b.png)
 
 # Glass Box Representation
-![Glass box](https://user-images.githubusercontent.com/46894997/52653855-d91f3d80-2f16-11e9-84a9-530d3e9985a6.png)
-
+![glass_box](https://user-images.githubusercontent.com/46894997/52685125-9db05d80-2f6e-11e9-8971-b4a6fcff7a48.png)
 # Morphological Chart
 |Sl.no|Function|mean 1|mean 2|mean 3|mean 4|
 |-----|--------|------|------|------|------|
