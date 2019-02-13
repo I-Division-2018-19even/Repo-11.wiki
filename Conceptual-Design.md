@@ -43,20 +43,20 @@ Steps|User Actions | system behavior|
 4||Cleans the drawing|
 
 # Functional Tree
-![Function tree](https://user-images.githubusercontent.com/46894997/52687477-1c5dc880-2f78-11e9-9939-e047aba22c25.png)
-
+![Function tree](https://user-images.githubusercontent.com/46894997/52688247-96dc1780-2f7b-11e9-9144-fa60ac63c1f7.png)
 # Glass Box Representation
-![glass_box](https://user-images.githubusercontent.com/46894997/52685125-9db05d80-2f6e-11e9-8971-b4a6fcff7a48.png)
+![Glass box](https://user-images.githubusercontent.com/46894997/52688198-685e3c80-2f7b-11e9-87e1-c53d4ce0a8e7.png)
 # Morphological Chart
 |Sl.no|Function|mean 1|mean 2|mean 3|mean 4|
 |-----|--------|------|------|------|------|
 |1|image input and processing|inkspace|autodesk fusion 360|pre-defined programme |- |
 |2|Movement of the pen|Belt and pulley mechanism| Rack and Pinion mechanism|Slider crank Mechanism |4-bar mechanism|
 |3|Choosing colour|switches|Manually adjusting|Bluetooth signal|-|
-|4|Storage|cylidrical|conical|broad tipped cylidrical|short tipped cylindrical|
-|5| tip design|round tip|broad tip|cross tip|oval topped tip|
-|6| Indication| LED | Buzzer | Display | Bluetooth Notification |
-|7| Cleaning| Brush | Roller | Spray Water|-|
+|4| Adding colour|drop powder in inside the design points| Use of broad tip |-|-|
+|5|Storage|cylidrical|conical|broad tipped cylidrical|short tipped cylindrical|
+|6| tip design|round tip|broad tip|cross tip|oval topped tip|
+|7| Indication| LED | Buzzer | Display | Bluetooth Notification |
+|8| Cleaning| Brush | Roller | Spray Water|-|
 
 
  
