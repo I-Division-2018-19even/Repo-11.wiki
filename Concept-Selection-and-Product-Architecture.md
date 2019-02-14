@@ -27,3 +27,15 @@
 |+Score|42|16|0|4|
 |-Score|4|5|0|31|
 |Total|32|11|0|-27|
+
+The Best Concept selected is Design Idea 1.
+
+## Identified Sub System List
+
+|SI.No| Sub System Name|
+|-|-|
+|1|Input System|
+|2|Colour Storage System||
+|3|Rangoli Drawing System|
+|4|Rangoli Cleaning System|
+
