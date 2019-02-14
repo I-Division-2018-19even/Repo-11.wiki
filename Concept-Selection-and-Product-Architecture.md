@@ -39,3 +39,28 @@ The Best Concept selected is Design Idea 1.
 |3|Rangoli Drawing System|
 |4|Rangoli Cleaning System|
 
+## System Interaction Details Table
+             Sub System 1
+|-|Sub System 2|Sub System 3|Sub System 4|
+|-|-|-|-|
+|Energy Interaction|0|0|0|
+|Data Interaction|1|1|1|
+|Material Interaction|0|0|0|
+|Spatial Interaction|0|0|0|
+
+           Sub System 2
+|-|Sub System 1|Sub System 3|Sub System 4|
+|-|-|-|-|
+|Energy Interaction|0|0|0|
+|Data Interaction|1|0|0|
+|Material Interaction|0|1|0|
+|Spatial Interaction|0|1|0|
+
+          Sub System 3
+|-|Sub System 1|Sub System 2|Sub System 4|
+|-|-|-|-|
+|Energy Interaction|0|0|0|
+|Material Interaction|0|1|0|
+|Data Interaction|1|0|0|
+|Spatial Interaction|0|1|0|
+
