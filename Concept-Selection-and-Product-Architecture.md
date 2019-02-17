@@ -28,7 +28,11 @@
 |-Score|4|5|0|31|
 |Total|32|11|0|-27|
 
-The Best Concept selected is Design Idea 1.
+# The Best Concept selected is Design Idea 1.
+
+## Clustering of Sub-functions and functions in glass box
+![clustering](https://user-images.githubusercontent.com/46894997/52914898-bf557000-32f3-11e9-901e-397f368a8d41.png)
+
 
 ## Identified Sub System List
 
@@ -40,7 +44,7 @@ The Best Concept selected is Design Idea 1.
 |4|Rangoli Cleaning System|
 
 ## System Interaction Details Table
-             Sub System 1
+###  Sub System 1
 |-|Sub System 2|Sub System 3|Sub System 4|
 |-|-|-|-|
 |Energy Interaction|0|0|0|
@@ -48,7 +52,7 @@ The Best Concept selected is Design Idea 1.
 |Material Interaction|0|0|0|
 |Spatial Interaction|0|0|0|
 
-           Sub System 2
+### Sub System 2
 |-|Sub System 1|Sub System 3|Sub System 4|
 |-|-|-|-|
 |Energy Interaction|0|0|0|
@@ -56,7 +60,7 @@ The Best Concept selected is Design Idea 1.
 |Material Interaction|0|1|0|
 |Spatial Interaction|0|1|0|
 
-          Sub System 3
+### Sub System 3
 |-|Sub System 1|Sub System 2|Sub System 4|
 |-|-|-|-|
 |Energy Interaction|0|0|0|
