@@ -20,13 +20,38 @@
 |Objectives|Design 1| Design 2| Design 3| Design 4|
 |-|-|-|-|-|
 |Accurate|++|0|datum|--|
-|User-friendly|+|0|datum|-|
+|User-friendly|+|0|datum|+|
 |Interactive|+|-|datum|0|
 |Portable|-|+|datum|+|
 |Automatic|++|++|datum|-|
 |+Score|42|16|0|4|
 |Score|4|5|0|31|
 |Total|32|11|0|-27|
+
+## Justification Chart
+
+|Design Idea No.|Objective|Score given|Justification|
+|-|-|-|-|
+|1|Accurate|18|Robotic arm joint will give more efficiency,better control and more degree of freedom for more accuracy.|
+| |User friendly|7|The machine will be fully controlled by the inputs given by user.|
+| |Interactive|5|The machine will have various functions so that user can use it easily.|
+| |Portable|-4|It can be easily moved as all the controls will be wireless.|
+| |Automatic|12|The machine will be having various functions directly controlled by the input given by user.|
+|2|Accurate|0|As compared to datum it will have less accuracy because shapes cannot be drawn precisely by this technique.|
+| |User friendly|0|While inserting design sheet user may face some problems.|
+| |Interactive|-5|It will be less interactive and aesthetically pleasing than datum.|
+| |Portable|4|It can be easily moved from one place to another due to its structure.|
+| |Automatic|12|It can be easily controlled by the user through various means. |
+|3|Accurate|0|-|
+| |User friendly|0|-|
+| |Interactive|0|-|
+| |Portable|0|-|
+| |Automatic|0|-|
+|4|Accurate|-18|It can move in only two directions having lesser degree of freedom.|
+| |User friendly|-7|It can be used easily by user.|
+| |Interactive|0|It will have almost similar function as compared to datum.|
+| |Portable|4|Due to less complex structure it will have greater portability.|
+| |Automatic|-6|User may have to control certain things.|
 
 # The Best Concept selected is Design Idea 1.
 
@@ -42,6 +67,20 @@
 |2|Colour Storage System||
 |3|Rangoli Drawing System|
 |4|Rangoli Cleaning System|
+
+## Functional Tree vs Component Hierarchy
+
+|-|Functions|Components|
+|-|-|-|
+1|image input and processing|Inkspace|
+|2|Movement of the pen|Belt and pulley mechanism|
+|3|Choosing colour|switches|
+|4| Adding colour|Use of broad tip|
+|5|Storage|Cylindrical|
+|6|Tip design|Broad tip|
+|7| Indication| LED |
+|8| Cleaning| Brush |
+ 
 
 ## System Interaction Details Table
 ###  Sub System 1
