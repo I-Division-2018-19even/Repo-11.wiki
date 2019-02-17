@@ -25,7 +25,7 @@
 |Portable|-|+|datum|+|
 |Automatic|++|++|datum|-|
 |+Score|42|16|0|4|
-|-Score|4|5|0|31|
+|Score|4|5|0|31|
 |Total|32|11|0|-27|
 
 # The Best Concept selected is Design Idea 1.
