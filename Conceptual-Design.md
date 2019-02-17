@@ -64,17 +64,17 @@ Steps|User Actions | system behavior|
 # Conceptual Models
 ### conceptual design 1:
 ![Cd1](https://user-images.githubusercontent.com/46894997/52657669-2f907a00-2f1f-11e9-85d4-4af8952ec213.jpg)
+![dropping design](https://user-images.githubusercontent.com/46894997/52913744-1d2f8b00-32e7-11e9-8073-0a7b2c6b245f.jpeg)
 
 ### conceptual design 2:
 
-![CM1](https://user-images.githubusercontent.com/46894997/52657106-e4299c00-2f1d-11e9-9ba5-9457d7795343.jpg)
+![cm2](https://user-images.githubusercontent.com/46894997/52913749-20c31200-32e7-11e9-9f2b-35184cd42693.jpeg)
 
 ### conceptual design 3:
 ![Cd3](https://user-images.githubusercontent.com/46894997/52677033-47352600-2f52-11e9-975e-74d8309df4ee.jpeg)
 
 ### conceptual design 4:
-![cd 4](https://user-images.githubusercontent.com/46894997/52677035-4ac8ad00-2f52-11e9-8eb3-df3807f2e0fa.jpeg)
-
+![4](https://user-images.githubusercontent.com/46894997/52913747-1ef94e80-32e7-11e9-95ec-48d8d91a3c83.jpeg)
 
 
 
