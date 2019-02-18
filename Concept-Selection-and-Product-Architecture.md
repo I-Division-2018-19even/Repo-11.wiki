@@ -35,9 +35,9 @@
 |1|Accurate|18|The dropper can be controlled by the movement along X-Y axis so it is able to draw accurate designs.|
 | |User friendly|7|The machine will be fully controlled by the inputs given by user.|
 | |Interactive|5|The machine will have various functions so that user can use it easily.|
-| |Portable|-4|It can be easily moved as the design and size of the machine is small.|
+| |Portable|-4|It can be easily moved as the design and seize of the machine is small.|
 | |Automatic|12|The machine will be having various functions directly controlled by the input given by user.|
-|2|Accurate|0|It cannot draw sharp designs.|
+|2|Accurate|0|It cannot not draw sharp designs.|
 | |User friendly|0|While inserting design sheet user may face some problems.|
 | |Interactive|-5|It will be less interactive and aesthetically pleasing than datum.|
 | |Portable|4|It can be easily moved from one place to another due to its structure.|
@@ -64,7 +64,7 @@
 |SI.No| Sub System Name|
 |-|-|
 |1|Input System|
-|2|Colour Storage System||
+|2|Colour Module||
 |3|Rangoli Drawing System|
 |4|Rangoli Cleaning System|
 
