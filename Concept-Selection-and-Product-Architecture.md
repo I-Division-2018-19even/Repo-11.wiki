@@ -121,3 +121,5 @@ Justification: The rangoli drawing sub-system will interact with colour system b
 |Material interaction|0|0|0|
 |Spatial Interaction|1|0|0|
 
+Justification:  The cleaning system will interact with drawing system to know if drawing is completed or no. The Drawing system and cleaning system is connected spatially and power is shared between all the sub-systems.
+
