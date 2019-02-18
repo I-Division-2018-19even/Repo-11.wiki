@@ -56,7 +56,7 @@
 # The Best Concept selected is Design Idea 1.
 
 ## Clustering of Sub-functions and functions in glass box
-![clustering](https://user-images.githubusercontent.com/46894997/52914898-bf557000-32f3-11e9-901e-397f368a8d41.png)
+![clustering](https://user-images.githubusercontent.com/46894997/52928431-a08fc180-3365-11e9-87ee-b1ef025d7b4a.png)
 
 
 ## Identified Sub System List
