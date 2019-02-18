@@ -24,9 +24,9 @@
 |Interactive|+|-|datum|0|
 |Portable|-|+|datum|+|
 |Automatic|++|++|datum|-|
-|+Score|42|16|0|4|
-|Score|4|5|0|31|
-|Total|32|11|0|-27|
+|+Score|42|16|0|-24|
+|Score|4|5|0|11|
+|Total|32|11|0|-13|
 
 ## Justification Chart
 
@@ -48,7 +48,7 @@
 | |Portable|0|-|
 | |Automatic|0|-|
 |4|Accurate|-18|It can be moved 360 degrees and beacuse of the arm joint it can make designs but it can draw square and rectangle properly..|
-| |User friendly|-7|It can be used easily by user.|
+| |User friendly|7|It can be used easily by user.|
 | |Interactive|0|It will have almost similar function as compared to datum.|
 | |Portable|4|Due to less complex structure it will have greater portability.|
 | |Automatic|-6|User may have to control certain things.|
