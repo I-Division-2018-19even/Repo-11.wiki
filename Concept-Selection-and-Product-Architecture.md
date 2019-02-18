@@ -32,12 +32,12 @@
 
 |Design Idea No.|Objective|Score given|Justification|
 |-|-|-|-|
-|1|Accurate|18|Robotic arm joint will give more efficiency,better control and more degree of freedom for more accuracy.|
+|1|Accurate|18|The dropper can be controlled by the movement along X-Y axis so it is able to draw accurate designs.|
 | |User friendly|7|The machine will be fully controlled by the inputs given by user.|
 | |Interactive|5|The machine will have various functions so that user can use it easily.|
-| |Portable|-4|It can be easily moved as all the controls will be wireless.|
+| |Portable|-4|It can be easily moved as the design and seize of the machine is small.|
 | |Automatic|12|The machine will be having various functions directly controlled by the input given by user.|
-|2|Accurate|0|As compared to datum it will have less accuracy because shapes cannot be drawn precisely by this technique.|
+|2|Accurate|0|It cannot not draw sharp designs.|
 | |User friendly|0|While inserting design sheet user may face some problems.|
 | |Interactive|-5|It will be less interactive and aesthetically pleasing than datum.|
 | |Portable|4|It can be easily moved from one place to another due to its structure.|
@@ -47,7 +47,7 @@
 | |Interactive|0|-|
 | |Portable|0|-|
 | |Automatic|0|-|
-|4|Accurate|-18|It can move in only two directions having lesser degree of freedom.|
+|4|Accurate|-18|It can be moved 360 degrees and beacuse of the arm joint it can make designs but it can draw square and rectangle properly..|
 | |User friendly|-7|It can be used easily by user.|
 | |Interactive|0|It will have almost similar function as compared to datum.|
 | |Portable|4|Due to less complex structure it will have greater portability.|
