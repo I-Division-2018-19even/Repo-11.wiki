@@ -86,8 +86,8 @@
 ###  Sub System 1
 |-|Sub System 2|Sub System 3|Sub System 4|
 |-|-|-|-|
-|Energy Interaction|0|0|0|
-|Data Interaction|1|1|1|
+|Energy Interaction|1|1|1|
+|Data Interaction|0|1|0|
 |Material Interaction|0|0|0|
 |Spatial Interaction|0|0|0|
 
@@ -96,8 +96,8 @@ Justification: The system sends data if rangoli powder is available or no. If ra
 ### Sub System 2
 |-|Sub System 1|Sub System 3|Sub System 4|
 |-|-|-|-|
-|Energy Interaction|0|0|0|
-|Data Interaction|1|0|0|
+|Energy Interaction|1|1|1|
+|Data Interaction|0|0|0|
 |Material Interaction|0|1|0|
 |Spatial Interaction|0|1|0|
 
@@ -106,10 +106,18 @@ Justification: The colour storage system will send the rangoli powder to the dra
 ### Sub System 3
 |-|Sub System 1|Sub System 2|Sub System 4|
 |-|-|-|-|
-|Energy Interaction|0|0|0|
+|Energy Interaction|1|1|1|
 |Material Interaction|0|1|0|
-|Data Interaction|1|0|0|
-|Spatial Interaction|0|1|0|
+|Data Interaction|1|0|1|
+|Spatial Interaction|0|1|1|
 
 Justification: The rangoli drawing sub-system will interact with colour system by sending the the powder it takes input of the design to be drawn. The drawing pen and the colour storage system are connected so that the powder can move.
+
+### Sub system 4
+|-|Sub System 1|Sub System 2|Sub System 3|
+|-|-|-|-|
+|Energy interaction|1|1|1|
+|Data interaction|1|0|1|
+|Material interaction|0|0|0|
+|Spatial Interaction|1|0|0|
 
