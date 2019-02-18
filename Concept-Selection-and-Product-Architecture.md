@@ -70,16 +70,7 @@
 
 ## Functional Tree vs Component Hierarchy
 
-|-|Functions|Components|
-|-|-|-|
-1|image input and processing|Inkspace|
-|2|Movement of the pen|Belt and pulley mechanism|
-|3|Choosing colour|switches|
-|4| Adding colour|Use of broad tip|
-|5|Storage|Cylindrical|
-|6|Tip design|Broad tip|
-|7| Indication| LED |
-|8| Cleaning| Brush |
+![component](https://user-images.githubusercontent.com/46894997/52945602-1ad93980-3398-11e9-86c9-439f1076a329.png)
  
 
 ## System Interaction Details Table
