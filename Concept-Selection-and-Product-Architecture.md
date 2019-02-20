@@ -64,9 +64,8 @@
 |SI.No| Sub System Name|
 |-|-|
 |1|Input System|
-|2|Colour Module||
-|3|Rangoli Drawing System|
-|4|Rangoli Cleaning System|
+|2|Rangoli Drawing System|
+|3|Rangoli Cleaning System|
 
 ## Functional Tree vs Component Hierarchy
 
@@ -75,42 +74,33 @@
 
 ## System Interaction Details Table
 ###  Sub System 1
-|-|Sub System 2|Sub System 3|Sub System 4|
-|-|-|-|-|
-|Energy Interaction|1|1|1|
-|Data Interaction|0|1|0|
-|Material Interaction|0|0|0|
-|Spatial Interaction|0|0|0|
+|-|Sub System 2|Sub System 3|
+|-|-|-|
+|Energy Interaction|1|1|
+|Data Interaction|1|1|
+|Material Interaction|0|0|
+|Spatial Interaction|0|0|
 
 Justification: The system sends data if rangoli powder is available or no. If rangoli powder is empty then user is asked to add colour. The system send data how the pen should move. It gives data from which the motors are controlled. The user will input if cleaning is required. 
 
+
 ### Sub System 2
-|-|Sub System 1|Sub System 3|Sub System 4|
-|-|-|-|-|
-|Energy Interaction|1|1|1|
-|Data Interaction|0|0|0|
-|Material Interaction|0|1|0|
-|Spatial Interaction|0|1|0|
-
-Justification: The colour storage system will send the rangoli powder to the drawing machine, it will send the data about the availability of colour in the machine. 
-
-### Sub System 3
-|-|Sub System 1|Sub System 2|Sub System 4|
-|-|-|-|-|
-|Energy Interaction|1|1|1|
-|Material Interaction|0|1|0|
-|Data Interaction|1|0|1|
-|Spatial Interaction|0|1|1|
+|-|Sub System 1|Sub System 3|
+|-|-|-|
+|Energy Interaction|1|1|
+|Material Interaction|1|0|
+|Data Interaction|1|1|
+|Spatial Interaction|0|1|
 
 Justification: The rangoli drawing sub-system will interact with colour system by sending the the powder it takes input of the design to be drawn. The drawing pen and the colour storage system are connected so that the powder can move.
 
-### Sub system 4
-|-|Sub System 1|Sub System 2|Sub System 3|
-|-|-|-|-|
-|Energy interaction|1|1|1|
-|Data interaction|1|0|1|
-|Material interaction|0|0|0|
-|Spatial Interaction|1|0|0|
+### Sub system 3
+|-|Sub System 1|Sub System 3|
+|-|-|-|
+|Energy interaction|1|1|
+|Data interaction|1|1|
+|Material interaction|0|0|
+|Spatial Interaction|1|0|
 
 Justification:  The cleaning system will interact with drawing system to know if drawing is completed or no. The Drawing system and cleaning system is connected spatially and power is shared between all the sub-systems.
 
