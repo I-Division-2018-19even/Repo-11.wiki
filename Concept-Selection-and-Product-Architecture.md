@@ -57,7 +57,7 @@
 ![Cd1](https://user-images.githubusercontent.com/46894997/52657669-2f907a00-2f1f-11e9-85d4-4af8952ec213.jpg)
 
 ## Clustering of Sub-functions and functions in glass box
-![clustering](https://user-images.githubusercontent.com/46894997/52928431-a08fc180-3365-11e9-87ee-b1ef025d7b4a.png)
+![clustering](https://user-images.githubusercontent.com/46894997/53065201-abc32880-34f0-11e9-9b39-151e74020540.png)
 
 
 ## Identified Sub System List
