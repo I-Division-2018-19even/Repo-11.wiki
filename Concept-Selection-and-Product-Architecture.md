@@ -79,10 +79,14 @@
 |-|-|-|
 |Energy Interaction|1|1|
 |Data Interaction|1|1|
-|Material Interaction|0|0|
+|Material Interaction|1|0|
 |Spatial Interaction|0|0|
 
-Justification: The system sends data if rangoli powder is available or no. If rangoli powder is empty then user is asked to add colour. The system send data how the pen should move. It gives data from which the motors are controlled. The user will input if cleaning is required. 
+Justification: 
+The input system will send the instructions on the movement of the motors and dropper to the drawing system, the system will send data if the drawing should be cleaned or no.
+The input system will send the stored powder to the drawing system.
+There will be only interaction of data and material between input system and other systems.
+
 
 
 ### Sub System 2
@@ -93,7 +97,10 @@ Justification: The system sends data if rangoli powder is available or no. If ra
 |Data Interaction|1|1|
 |Spatial Interaction|0|1|
 
-Justification: The rangoli drawing sub-system will interact with colour system by sending the the powder it takes input of the design to be drawn. The drawing pen and the colour storage system are connected so that the powder can move.
+Justification: 
+The drawing system will take instructions regarding the movement of dropper and motors.
+The drawing system will take powder material from the input system which is given by the user.
+The drawing system and the cleaning system should be connected spatially for cleaning the rangoli drawn. 
 
 ### Sub system 3
 |-|Sub System 1|Sub System 3|
@@ -103,5 +110,9 @@ Justification: The rangoli drawing sub-system will interact with colour system b
 |Material interaction|0|0|
 |Spatial Interaction|1|0|
 
-Justification:  The cleaning system will interact with drawing system to know if drawing is completed or no. The Drawing system and cleaning system is connected spatially and power is shared between all the sub-systems.
+Justification:  
+The cleaning system will take instruction from the drawing system if drawing is completed or no.
+The cleaning system will take data from input system if the cleaning is required or no.
+The cleaning system and the drawing system should be connected physically so that the rangoli drawn by the drawing system can be cleaned.
+
 
