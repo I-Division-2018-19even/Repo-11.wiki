@@ -24,3 +24,12 @@
 ## CIRCUIT DIAGRAM ##
 ![Screenshot (12)](https://user-images.githubusercontent.com/46922097/54494674-e018e180-4902-11e9-8d9e-822686942eff.png)
 
+## BILL of MATERIALS
+
+Y-axis
+
+![BOM](https://user-images.githubusercontent.com/46894997/54520689-44818280-498f-11e9-9e7e-75c88d3d22cc.png)
+
+X-axis
+
+![x-axis](https://user-images.githubusercontent.com/46894997/54520694-45b2af80-498f-11e9-9a18-6f5b0a902093.png)
