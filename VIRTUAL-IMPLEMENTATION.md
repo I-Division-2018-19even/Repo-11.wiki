@@ -9,6 +9,11 @@
 ### Colour Module ###
 ![11 RANGOLI 2-Page-2](https://user-images.githubusercontent.com/46922097/54517278-3def0d00-4987-11e9-932e-a8787dca6c80.png)
 
+## Combined Flowchart ##
+
+![11 RANGOLI (1) (1) (1) (1)](https://user-images.githubusercontent.com/46922097/54517755-9541ad00-4988-11e9-8e96-3f0651b3c656.png)
+
+
 ## CIRCUIT DIAGRAM ##
 ![Screenshot (12)](https://user-images.githubusercontent.com/46922097/54494674-e018e180-4902-11e9-8d9e-822686942eff.png)
 
