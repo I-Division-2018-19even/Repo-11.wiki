@@ -1,5 +1,12 @@
 # VIRTUAL IMPLEMENTATION #
 
+## 3D-MODEL
+![3D](https://user-images.githubusercontent.com/46894997/54518104-87d8f280-4989-11e9-9033-8c8dbd320d79.png)
+![3d](https://user-images.githubusercontent.com/46894997/54518102-87405c00-4989-11e9-8603-3d826fe98202.png)
+![3d](https://user-images.githubusercontent.com/46894997/54518103-87d8f280-4989-11e9-9960-31a266a71a67.png)
+![3D](https://user-images.githubusercontent.com/46894997/54518106-88718900-4989-11e9-87e7-bb1644e72b5c.png)
+
+
 ## Subsystem 1  ##
 ### Rangoli Drawing System ###
 
