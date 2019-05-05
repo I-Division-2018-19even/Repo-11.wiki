@@ -70,7 +70,7 @@
 
 ## Functional Tree vs Component Hierarchy
 
-![component](https://user-images.githubusercontent.com/46894997/52945602-1ad93980-3398-11e9-86c9-439f1076a329.png)
+![ch](https://user-images.githubusercontent.com/46894997/57194194-8f685100-6f61-11e9-8907-bc8c7127da1b.png)
  
 
 ## System Interaction Details Table
