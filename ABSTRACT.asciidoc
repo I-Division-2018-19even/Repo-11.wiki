@@ -1,6 +1,0 @@
-## A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with an interactive robot. The machine should draw accurate rangoli and work automatically, it should be user-friendly and portable. The machine should be able to draw 33 X 22 cm design dimensions by using 2 colours and the machine should be stationary and it should weigh less than 3 kg and it should cost less than Rs. 4000. The machine should draw geometric shapes and add colour in them by asking the user and it should indicate once the machine finishes drawing.
-
-
-## According to input given by the user rangoli drawing system read the input and will direct the stepper motor to move the ascending pen and the pen draws geometric shapes .Once the design is completed stepper motor will turn off and LED Blinks to indicate that design is completed if design is not completed again the rangoli drawing system will read the input.
-
-
