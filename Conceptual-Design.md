@@ -1,14 +1,14 @@
 # Problem Definition
-A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with an interactive robot. The machine should draw accurate rangoli and work automatically, it should be user-friendly and portable. The machine should be able to draw 33 X 22 cm design dimensions by using 2-3 colours and the machine should be stationary and it should weigh less than 3 kg and it should cost less than Rs. 4000. The machine should draw geometric shapes using different colours by asking the user and even clean the rangoli drawn and it should indicate once the machine finishes drawing.
-
+A boy in an upcoming Rangoli competition wants to show his talent of creating Rangoli with an interactive robot. The machine should draw accurate rangoli and work automatically, it should be user-friendly and portable. The machine should be of the dimensions 50 X 45 cm design dimensions by using any colour powder and the machine should be stationary and it should weigh less than 3 kg and it should cost less than Rs. 4000. The machine should draw geometric shapes minimum 4 designs and take input from the mobile app.
 # Black Box
 ![black box](https://user-images.githubusercontent.com/46894997/52654232-97db5d80-2f17-11e9-8a06-a170dc9925a2.png)
 
 # List of main functions:
-* Draw Geometric designs.
-* User chooses colour.
-* indicate after completion.
-* Cleaning the Rangoli drawn.
+* Draw minimum 4 designs
+* It should be able to draw geometric shapes.
+* Take input from the mobile app.
+* User can choose the design.
+
 
 # User interaction System
 ### Storage
@@ -29,18 +29,11 @@ Steps|User Actions | system behavior|
 ### Drawing
 Steps|User Actions | system behavior|
 -|-|-|
-1| Enter the required colour||
+1| Enter the required design||
 2||Accepts the input|
-3||Adjust the colour dropping pen|
+3||Adjust the dropping pen|
 4||Design is drawn|
 
-### Cleaning
-Steps|User Actions | system behavior|
--|-|-|
-1||Indicates that design is drawn|
-2|Input if cleaning is required||
-3||Accepts input|
-4||Cleans the drawing|
 
 # Functional Tree
 ![Function tree](https://user-images.githubusercontent.com/46894997/52688247-96dc1780-2f7b-11e9-9144-fa60ac63c1f7.png)
