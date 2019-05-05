@@ -1,6 +1,6 @@
 # Sprint-1
 ## x-axis and dropper
-FABRICATION SYSTEM
+## FABRICATION SYSTEM
 * 12 mm steel rods
 * NUTS and BOLTS
 * Acrylic sheets  according to 3D design
@@ -12,16 +12,16 @@ FABRICATION SYSTEM
 * Rack and Pinion
 * Metal Sheet
 
-INTERACTION ASPECT DETAILS
-ENERGY INTERACTION
+## INTERACTION ASPECT DETAILS
+### ENERGY INTERACTION
 * The stepper motor had to be given 12v supply from the motor driver. 
 *  the servo required 5v power supply from the Arduino.
 
-DATA INTERACTION
+### DATA INTERACTION
 * The motor had to be guided by set of instruction from the Arduino.
 * The servo motor was given instruction about when to open the dropper.
 
-PROGRAM
+## PROGRAM
 
 int a=4;
 int b=5;
