@@ -45,12 +45,12 @@ Steps|User Actions | system behavior|
 |-----|--------|------|------|------|------|
 |1|image input and processing|inkspace|autodesk fusion 360|pre-defined programme |- |
 |2|Movement of the pen|Belt and pulley mechanism| Rack and Pinion mechanism|Slider crank Mechanism |4-bar mechanism|
-|3|Choosing colour|switches|Manually adjusting|Bluetooth signal|-|
+|3|Choosing design|switches|Manually adjusting|Bluetooth signal|-|
 |4| Adding colour|drop powder in inside the design points| Use of broad tip |-|-|
 |5|Storage|cylidrical|conical|broad tipped cylidrical|short tipped cylindrical|
 |6| tip design|round tip|broad tip|cross tip|oval topped tip|
 |7| Indication| LED | Buzzer | Display | Bluetooth Notification |
-|8| Cleaning| Brush | Roller | Spray Water|-|
+
 
 
  
