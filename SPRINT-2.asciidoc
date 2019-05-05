@@ -1,5 +1,0 @@
-## sprint2 consists of Colour dropping system.
-In sprint 2 there is a box .Servo motor is used for the movement of the box .According to the input given by the user servo motor direct the alignment of that box along X axis. 
-
-The dropper is made up of foam sheet.
-
