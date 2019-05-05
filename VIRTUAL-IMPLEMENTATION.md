@@ -1,4 +1,4 @@
-# Sub-system 1
+# SUB-SYSTEM 1
 ### FLOWCHART
 ![ss-1](https://user-images.githubusercontent.com/46894997/57192788-dc442b80-6f51-11e9-8d0a-be95ce00ed49.png)
 
