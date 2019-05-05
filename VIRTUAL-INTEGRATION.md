@@ -7,18 +7,6 @@
 ![3D](https://user-images.githubusercontent.com/46894997/54518106-88718900-4989-11e9-87e7-bb1644e72b5c.png)
 
 
-## Subsystem 1  ##
-### Input System ###
-![ss-1](https://user-images.githubusercontent.com/46894997/57192788-dc442b80-6f51-11e9-8d0a-be95ce00ed49.png)
-
-
-## Subsystem 2 ##
-### Y-axis system ###
-![ss-2](https://user-images.githubusercontent.com/46894997/57192789-df3f1c00-6f51-11e9-9d0b-6ca59fd736f7.png)
-
-## Subsystem 3 ##
-### X-axis and dropping system ###
-![ss-3](https://user-images.githubusercontent.com/46894997/57192790-e23a0c80-6f51-11e9-807b-80278d5198e6.png)
 
 ## Combined Flowchart ##
 
