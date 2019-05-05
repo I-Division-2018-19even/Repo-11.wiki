@@ -8,13 +8,17 @@
 
 
 ## Subsystem 1  ##
-### Rangoli Drawing System ###
+### Input System ###
+![ss-1](https://user-images.githubusercontent.com/46894997/57192788-dc442b80-6f51-11e9-8d0a-be95ce00ed49.png)
 
-![11 RANGOLI (1) (2)](https://user-images.githubusercontent.com/46922097/54495188-a4344b00-4907-11e9-864e-aff3c30d2aaa.png)
 
 ## Subsystem 2 ##
-### Colour Module ###
-![11 RANGOLI 2-Page-2](https://user-images.githubusercontent.com/46922097/54517278-3def0d00-4987-11e9-932e-a8787dca6c80.png)
+### Y-axis system ###
+![ss-2](https://user-images.githubusercontent.com/46894997/57192789-df3f1c00-6f51-11e9-9d0b-6ca59fd736f7.png)
+
+## Subsystem 3 ##
+### X-axis and dropping system ###
+![ss-3](https://user-images.githubusercontent.com/46894997/57192790-e23a0c80-6f51-11e9-807b-80278d5198e6.png)
 
 ## Combined Flowchart ##
 
