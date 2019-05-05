@@ -36,8 +36,7 @@ Steps|User Actions | system behavior|
 
 
 # Functional Tree
-![Function tree](https://user-images.githubusercontent.com/46894997/52688247-96dc1780-2f7b-11e9-9144-fa60ac63c1f7.png)
-
+![ft](https://user-images.githubusercontent.com/46894997/57194110-6abfa980-6f60-11e9-82e7-459e50dd252d.png)
 # Glass Box Representation
 ![glassB_f](https://user-images.githubusercontent.com/46894997/57192228-c6cc0300-6f4b-11e9-828f-068456234788.png)
 
