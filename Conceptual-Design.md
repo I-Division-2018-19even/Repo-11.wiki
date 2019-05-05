@@ -39,7 +39,7 @@ Steps|User Actions | system behavior|
 ![Function tree](https://user-images.githubusercontent.com/46894997/52688247-96dc1780-2f7b-11e9-9144-fa60ac63c1f7.png)
 
 # Glass Box Representation
-![Glass box](https://user-images.githubusercontent.com/46894997/52927927-fc0c8000-3362-11e9-97c6-63b2fc71fd7f.png)
+![glassB_f](https://user-images.githubusercontent.com/46894997/57192228-c6cc0300-6f4b-11e9-828f-068456234788.png)
 
 |Sl.no|Function|mean 1|mean 2|mean 3|mean 4|
 |-----|--------|------|------|------|------|
