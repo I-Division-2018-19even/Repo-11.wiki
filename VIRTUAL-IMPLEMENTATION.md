@@ -22,11 +22,11 @@
 
 ## Combined Flowchart ##
 
-![11 RANGOLI (1) (1) (1) (1)](https://user-images.githubusercontent.com/46922097/54517755-9541ad00-4988-11e9-8e96-3f0651b3c656.png)
+![combined_f](https://user-images.githubusercontent.com/46894997/57193013-75744180-6f54-11e9-9f94-c2515ae092a8.png)
 
 
 ## CIRCUIT DIAGRAM ##
-![Screenshot (12)](https://user-images.githubusercontent.com/46922097/54494674-e018e180-4902-11e9-8d9e-822686942eff.png)
+![circuit](https://user-images.githubusercontent.com/46894997/57192853-ce42da80-6f52-11e9-8fa1-f056f8163947.png)
 
 ## BILL of MATERIALS
 
