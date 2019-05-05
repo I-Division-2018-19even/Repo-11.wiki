@@ -57,7 +57,7 @@
 ![Cd1](https://user-images.githubusercontent.com/46894997/52657669-2f907a00-2f1f-11e9-85d4-4af8952ec213.jpg)
 
 ## Clustering of Sub-functions and functions in glass box
-![clustering](https://user-images.githubusercontent.com/46894997/53065201-abc32880-34f0-11e9-9b39-151e74020540.png)
+![clustering](https://user-images.githubusercontent.com/46894997/57192228-c6cc0300-6f4b-11e9-828f-068456234788.png)
 
 
 ## Identified Sub System List
@@ -65,8 +65,8 @@
 |SI.No| Sub System Name|
 |-|-|
 |1|Input System|
-|2|Rangoli Drawing System|
-|3|Rangoli Cleaning System|
+|2|Y-axis |
+|3|X-axis and dropping unit|
 
 ## Functional Tree vs Component Hierarchy
 
@@ -79,13 +79,14 @@
 |-|-|-|
 |Energy Interaction|1|1|
 |Data Interaction|1|1|
-|Material Interaction|1|0|
+|Material Interaction|0|0|
 |Spatial Interaction|0|0|
 
 Justification: 
-The input system will send the instructions on the movement of the motors and dropper to the drawing system, the system will send data if the drawing should be cleaned or no.
+The input system will send the instructions on the movement of the motors and dropper to the drawing system, the system will send data according to the design input given by the user. 
+It generates the required set of instruction to draw that particular design.
 The input system will send the stored powder to the drawing system.
-There will be only interaction of data and material between input system and other systems.
+There will be only interaction of data and energy between input system and other systems.
 
 
 
@@ -93,26 +94,23 @@ There will be only interaction of data and material between input system and oth
 |-|Sub System 1|Sub System 3|
 |-|-|-|
 |Energy Interaction|1|1|
-|Material Interaction|1|0|
+|Material Interaction|0|0|
 |Data Interaction|1|1|
 |Spatial Interaction|0|1|
 
 Justification: 
-The drawing system will take instructions regarding the movement of dropper and motors.
-The drawing system will take powder material from the input system which is given by the user.
-The drawing system and the cleaning system should be connected spatially for cleaning the rangoli drawn. 
+The y-axis sub-system will take input of the instruction from the user and move accordingly.
+The x-axis sub-system is housed on the y-axis sub-system so there is an spatial interaction and it even data interaction is present in this. 
 
 ### Sub system 3
-|-|Sub System 1|Sub System 3|
+|-|Sub System 1|Sub System 2|
 |-|-|-|
 |Energy interaction|1|1|
 |Data interaction|1|1|
 |Material interaction|0|0|
-|Spatial Interaction|1|0|
+|Spatial Interaction|0|1|
 
 Justification:  
-The cleaning system will take instruction from the drawing system if drawing is completed or no.
-The cleaning system will take data from input system if the cleaning is required or no.
-The cleaning system and the drawing system should be connected physically so that the rangoli drawn by the drawing system can be cleaned.
-
+The x-axis is placed on the y-axis so there is spatial interaction and the data of when the x-axis should move after the y-axis is done by the data interaction.
+The x-axis will move and drop/open the dropper according to the data or the design that the user has given in the input system.
 
