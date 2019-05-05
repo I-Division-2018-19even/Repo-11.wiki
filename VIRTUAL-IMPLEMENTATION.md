@@ -1,6 +1,8 @@
 # SUB-SYSTEM 1
 ### FLOWCHART
 ![ss-1](https://user-images.githubusercontent.com/46894997/57192788-dc442b80-6f51-11e9-8d0a-be95ce00ed49.png)
+### CIRCUIT DIAGRAM
+![SS1](https://user-images.githubusercontent.com/46894997/57197913-4a0c4980-6f8a-11e9-8f77-15c6b4654a43.png)
 
 # SUB-SYSTEM 2
 ### FLOWCHART
